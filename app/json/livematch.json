@@ -1,10 +1,254 @@
 [
   {
+    "team1_name": "SA",
+    "team2_name": "ENG",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187747/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187757/image",
+    "time": "1797598700125",
+    "league_name": "Cricket || Basil D'Oliveira Trophy",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd?|drmScheme=clearkey&drmLicense=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966"
+      },
+      {
+        "link_title": "WILLOW ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd?|drmScheme=clearkey&drmLicense=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966"
+      },
+      {
+        "link_title": "FANCODE FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "link_title": "SKY CRICKET FHD",
+        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8"
+      },
+      {
+        "link_title": "TAPMAD FHD",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.44/hls/KKKKA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "SL-W",
+    "team2_name": "AUS-W",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187806/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/213117/image",
+    "time": "1797598700125",
+    "league_name": "Cricket || One Day International Women",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "FANCODE FHD",
+        "channel_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "STA",
+    "team2_name": "STR",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187762/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187763/image",
+    "time": "1797598700126",
+    "league_name": "Cricket || Big Bash League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd?|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
+      },
+      {
+        "link_title": "WILLOW ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd?|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
+      },
+      {
+        "link_title": "TAPMAD FHD",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "U19 Asia Cup",
+    "team2_name": "U19 Asia Cup",
+    "team1_logo_url": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+    "team2_logo_url": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+    "time": "1797598700126",
+    "league_name": "Cricket || Women's U19 Asia Cup",
+    "league_icon": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd?|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+      },
+      {
+        "link_title": "STARZPLAY FHD",
+        "channel_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+      },
+      {
+        "link_title": "WILLOW ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd?|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+      },
+      {
+        "link_title": "SonyLiv (Asia)",
+        "channel_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8"
+      },
+      {
+        "link_title": "T SPORTS HD",
+        "channel_url": "https://spchx.bondsplive.site/167590/logosp.webp"
+      },
+      {
+        "link_title": "T SPORTS HD",
+        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Al-Khaleej",
+    "team2_name": "Diriyah",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/167228/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/853574/image",
+    "time": "1797598700126",
+    "league_name": "Football || Saudi Pro League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no_link.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "GOLF EVENTOS",
+    "team2_name": "GOLF EVENTOS",
+    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+    "time": "1797598700126",
+    "league_name": "Others || GOLF EVENTOS",
+    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+    "category": "Others",
+    "live_links": [
+      {
+        "link_title": "SKY GOLF FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd?|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a"
+      },
+      {
+        "link_title": "SKY GOLF ALT",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd?|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.59/hls/UUUU.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "One Friday Fights",
+    "team2_name": "One Friday Fights",
+    "team1_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+    "team2_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+    "time": "1797598700126",
+    "league_name": "Boxing || One Friday Fights",
+    "league_icon": "https://iili.io/FDjaT1R.md.png",
+    "category": "Boxing",
+    "live_links": [
+      {
+        "link_title": "One Fight FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd?|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
+      }
+    ]
+  },
+  {
+    "team1_name": "South Africa",
+    "team2_name": "England",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187747/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187757/image",
+    "time": "1797598700126",
+    "league_name": "Cricket || Basil D'Oliveira Trophy",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd?|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702"
+      },
+      {
+        "link_title": "WILLOW - ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd?|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702"
+      },
+      {
+        "link_title": "FANCODE - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "link_title": "SKY CRICKET - AQ",
+        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+      },
+      {
+        "link_title": "TAPMAD - AQ",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Asia Cup",
+    "team2_name": "Asia Cup",
+    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "time": "1797598700126",
+    "league_name": "Cricket || Women's U19 Asia Cup",
+    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd?|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+      },
+      {
+        "link_title": "STARZPLAY - AQ",
+        "channel_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+      },
+      {
+        "link_title": "WILLOW - ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd?|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+      },
+      {
+        "link_title": "SonyLiv",
+        "channel_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Pakistan vs Thailand - 11 Dec 2026",
+    "team2_name": "Pakistan vs Thailand - 11 Dec 2026",
+    "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+    "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+    "time": "1797598700126",
+    "league_name": "Sports || Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+    "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+    "category": "Sports",
+    "live_links": [
+      {
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+      }
+    ]
+  },
+  {
     "team1_name": "AUS",
     "team2_name": "NZ",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/187746/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/187755/image",
-    "time": "1797574566851",
+    "time": "1797598700126",
     "league_name": "Cricket || Trans-Tasman Trophy",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
     "category": "Cricket",
@@ -44,207 +288,11 @@
     ]
   },
   {
-    "team1_name": "NZ-W",
-    "team2_name": "BAN-W",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/213115/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187809/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || One Day International Women",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "TNT SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-      }
-    ]
-  },
-  {
-    "team1_name": "SL-W",
-    "team2_name": "AUS-W",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187806/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/213117/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || One Day International Women",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "FANCODE FHD",
-        "channel_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "U19 Asia Cup",
-    "team2_name": "U19 Asia Cup",
-    "team1_logo_url": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-    "team2_logo_url": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-    "time": "1797574566852",
-    "league_name": "Cricket || Women's U19 Asia Cup",
-    "league_icon": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd?|drmScheme=clearkey&drmLicense=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
-      },
-      {
-        "link_title": "STARZPLAY FHD",
-        "channel_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-      },
-      {
-        "link_title": "WILLOW ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd?|drmScheme=clearkey&drmLicense=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
-      },
-      {
-        "link_title": "SonyLiv (Asia)",
-        "channel_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8"
-      },
-      {
-        "link_title": "T SPORTS HD",
-        "channel_url": "https://spchx.bondsplive.site/167590/logosp.webp"
-      },
-      {
-        "link_title": "T SPORTS HD",
-        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "GOLF EVENTOS",
-    "team2_name": "GOLF EVENTOS",
-    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-    "time": "1797574566852",
-    "league_name": "Others || GOLF EVENTOS",
-    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-    "category": "Others",
-    "live_links": [
-      {
-        "link_title": "SKY GOLF FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd?|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a"
-      },
-      {
-        "link_title": "SKY GOLF ALT",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd?|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a"
-      },
-      {
-        "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.59/hls/UUUU.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Australia",
-    "team2_name": "New Zealand",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187746/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187755/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || Trans-Tasman Trophy",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd?|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
-      },
-      {
-        "link_title": "TNT SPORTS - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "link_title": "FANCODE - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "link_title": "WILLOW - ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd?|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
-      },
-      {
-        "link_title": "TAPMAD - AQ",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-      },
-      {
-        "link_title": "TEN SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-      },
-      {
-        "link_title": "PTV SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Sri Lanka Women",
-    "team2_name": "Australia Women",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187806/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/213117/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || One Day International Women",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "FANCODE - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "link_title": "FANCODE - IN",
-        "channel_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO"
-      }
-    ]
-  },
-  {
-    "team1_name": "Asia Cup",
-    "team2_name": "Asia Cup",
-    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "time": "1797574566852",
-    "league_name": "Cricket || Women's U19 Asia Cup",
-    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd?|drmScheme=clearkey&drmLicense=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
-      },
-      {
-        "link_title": "STARZPLAY - AQ",
-        "channel_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-      },
-      {
-        "link_title": "WILLOW - ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd?|drmScheme=clearkey&drmLicense=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
-      },
-      {
-        "link_title": "SonyLiv",
-        "channel_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Pakistan vs Thailand - 11 Dec 2026",
-    "team2_name": "Pakistan vs Thailand - 11 Dec 2026",
-    "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
-    "league_name": "Sports || Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-    "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "category": "Sports",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
     "team1_name": "ILT20",
     "team2_name": "ILT20",
     "team1_logo_url": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
     "team2_logo_url": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Cricket || International League T20 2026",
     "league_icon": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
     "category": "Cricket",
@@ -292,7 +340,7 @@
     "team2_name": "SL",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/187765/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/187756/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Cricket || One Day International",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
     "category": "Cricket",
@@ -364,7 +412,7 @@
     "team2_name": "IND-W",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/213118/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/213119/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Cricket || One Day International",
     "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
     "category": "Cricket",
@@ -404,46 +452,14 @@
     ]
   },
   {
-    "team1_name": "STA",
-    "team2_name": "STR",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187762/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187763/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no_link.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "THU",
     "team2_name": "SIX",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/187758/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/187764/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Cricket || Big Bash League",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
     "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no_link.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Al-Khaleej",
-    "team2_name": "Diriyah",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/167228/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/853574/image",
-    "time": "1797574566852",
-    "league_name": "Football || Saudi Pro League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-    "category": "Football",
     "live_links": [
       {
         "link_title": "Link 1",
@@ -456,7 +472,7 @@
     "team2_name": "ISL",
     "team1_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Football || Indian Super League",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
     "category": "Football",
@@ -476,27 +492,11 @@
     ]
   },
   {
-    "team1_name": "Sydney FC",
-    "team2_name": "Perth Glory",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/5971/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2945/image",
-    "time": "1797574566852",
-    "league_name": "Football || A-League Men",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no_link.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "AEW",
     "team2_name": "AEW",
     "team1_logo_url": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
     "team2_logo_url": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Boxing || AEW Dynamite",
     "league_icon": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
     "category": "Boxing",
@@ -520,7 +520,7 @@
     "team2_name": "Formula 1",
     "team1_logo_url": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
     "team2_logo_url": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Motorsport || Formula 1",
     "league_icon": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
     "category": "Motorsport",
@@ -572,7 +572,7 @@
     "team2_name": "MotoGP",
     "team1_logo_url": "https://i.ibb.co/6chYXnTd/mgpp.png",
     "team2_logo_url": "https://i.ibb.co/6chYXnTd/mgpp.png",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Motorsport || MotoGP",
     "league_icon": "https://i.ibb.co/6chYXnTd/mgpp.png",
     "category": "Motorsport",
@@ -608,27 +608,11 @@
     ]
   },
   {
-    "team1_name": "One Friday Fights",
-    "team2_name": "One Friday Fights",
-    "team1_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-    "team2_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-    "time": "1797574566852",
-    "league_name": "Boxing || One Friday Fights",
-    "league_icon": "https://iili.io/FDjaT1R.md.png",
-    "category": "Boxing",
-    "live_links": [
-      {
-        "link_title": "One Fight FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd?|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
-      }
-    ]
-  },
-  {
     "team1_name": "SmackDown",
     "team2_name": "SmackDown",
     "team1_logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
     "team2_logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Boxing || Friday Night SmackDown",
     "league_icon": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
     "category": "Boxing",
@@ -652,7 +636,7 @@
     "team2_name": "WWE NXT",
     "team1_logo_url": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
     "team2_logo_url": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Boxing || WWE NXT",
     "league_icon": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
     "category": "Boxing",
@@ -676,7 +660,7 @@
     "team2_name": "WWE RAW",
     "team1_logo_url": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
     "team2_logo_url": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Boxing || Monday Night RAW",
     "league_icon": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
     "category": "Boxing",
@@ -712,7 +696,7 @@
     "team2_name": "S. Garcia",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/461458/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/470057/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Boxing || UFC",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
     "category": "Boxing",
@@ -764,43 +748,11 @@
     ]
   },
   {
-    "team1_name": "South Africa",
-    "team2_name": "England",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187747/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187757/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || Basil D'Oliveira Trophy",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
-    "team1_name": "Melbourne Stars",
-    "team2_name": "Adelaide Strikers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187762/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187763/image",
-    "time": "1797574566852",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
     "team1_name": "ILT T20",
     "team2_name": "ILT T20",
     "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
     "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Cricket || International League T20",
     "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
     "category": "Cricket",
@@ -840,7 +792,7 @@
     "team2_name": "Al Faisaly",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/56021/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/56035/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Football || Saudi Pro League",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
     "category": "Football",
@@ -856,7 +808,7 @@
     "team2_name": "Göztepe",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/207011/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/3054/image",
-    "time": "1797574566852",
+    "time": "1797598700126",
     "league_name": "Football || Trendyol Süper Lig",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
     "category": "Football",
@@ -872,7 +824,7 @@
     "team2_name": "Fenerbahçe",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/6063/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/3052/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Trendyol Süper Lig",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
     "category": "Football",
@@ -888,7 +840,7 @@
     "team2_name": "Toulouse",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/1661/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/1681/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Coupe de France",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
     "category": "Football",
@@ -904,7 +856,7 @@
     "team2_name": "VfL Osnabrück",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2523/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/2581/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || 2. Bundesliga",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
     "category": "Football",
@@ -920,7 +872,7 @@
     "team2_name": "Holstein Kiel",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2532/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/2573/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || 2. Bundesliga",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
     "category": "Football",
@@ -936,7 +888,7 @@
     "team2_name": "Lazio",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2801/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/2699/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Serie A",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
     "category": "Football",
@@ -952,7 +904,7 @@
     "team2_name": "Willem II Tilburg",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2972/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/2961/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || VriendenLoterij Eredivisie",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
     "category": "Football",
@@ -968,7 +920,7 @@
     "team2_name": "SV Werder Bremen",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2672/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/2534/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Bundesliga",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
     "category": "Football",
@@ -984,7 +936,7 @@
     "team2_name": "Nantes",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/39126/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/1647/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Coupe de France",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
     "category": "Football",
@@ -1000,7 +952,7 @@
     "team2_name": "Inter",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2689/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/2697/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Serie A",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
     "category": "Football",
@@ -1016,7 +968,7 @@
     "team2_name": "Lorient",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/59247/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/1656/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Coupe de France",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
     "category": "Football",
@@ -1032,7 +984,7 @@
     "team2_name": "RC Strasbourg",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/237364/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/1659/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Coupe de France",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
     "category": "Football",
@@ -1048,10 +1000,66 @@
     "team2_name": "Sheffield United",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/8/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/15/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Football || Championship",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
     "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+      }
+    ]
+  },
+  {
+    "team1_name": "Australia",
+    "team2_name": "New Zealand",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187746/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187755/image",
+    "time": "1797598700127",
+    "league_name": "Cricket || Trans-Tasman Trophy",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd?|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+      },
+      {
+        "link_title": "TNT SPORTS - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "link_title": "FANCODE - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "link_title": "WILLOW - ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd?|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+      },
+      {
+        "link_title": "TAPMAD - AQ",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+      },
+      {
+        "link_title": "TEN SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+      },
+      {
+        "link_title": "PTV SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Sydney Thunder",
+    "team2_name": "Sydney Sixers",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187758/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187764/image",
+    "time": "1797598700127",
+    "league_name": "Cricket || Big Bash League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "category": "Cricket",
     "live_links": [
       {
         "link_title": "Intro",
@@ -1064,7 +1072,7 @@
     "team2_name": "Sri Lanka",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/187765/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/187756/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Cricket || One Day International",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
     "category": "Cricket",
@@ -1080,7 +1088,7 @@
     "team2_name": "India Women",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/213118/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/213119/image",
-    "time": "1797574566852",
+    "time": "1797598700127",
     "league_name": "Cricket || One Day International, Women",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
     "category": "Cricket",
@@ -1108,11 +1116,79 @@
     ]
   },
   {
+    "team1_name": "Philadelphia Eagles",
+    "team2_name": "Seattle Seahawks",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4428/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4430/image",
+    "time": "1797598700128",
+    "league_name": "American football || NFL",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+      }
+    ]
+  },
+  {
+    "team1_name": "Buffalo Bills",
+    "team2_name": "Chicago Bears",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4414/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4391/image",
+    "time": "1797598700128",
+    "league_name": "American football || NFL",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+      }
+    ]
+  },
+  {
+    "team1_name": "Sri Lanka Women",
+    "team2_name": "Australia Women",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187806/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/213117/image",
+    "time": "1797598700128",
+    "league_name": "Cricket || One Day International Women",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "FANCODE - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "link_title": "FANCODE - IN",
+        "channel_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO"
+      }
+    ]
+  },
+  {
+    "team1_name": "Perth Scorchers",
+    "team2_name": "Hobart Hurricanes",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187735/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187759/image",
+    "time": "1797598700128",
+    "league_name": "Cricket || Big Bash League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+      }
+    ]
+  },
+  {
     "team1_name": "New Zealand Women",
     "team2_name": "Bangladesh Women",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/213115/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/187809/image",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Cricket || Twenty20 International Women",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
     "category": "Cricket",
@@ -1136,7 +1212,7 @@
     "team2_name": "Steve Garcia",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/461458/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/470057/image",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Boxing || UFC",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/19906/image",
     "category": "Boxing",
@@ -1152,7 +1228,7 @@
     "team2_name": "AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch all the action from AfrAsia Bank Mauritius Open Day 2, LIVE on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1168,7 +1244,7 @@
     "team2_name": "India vs Indonesia - 11 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch India take on Indonesia in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1184,7 +1260,7 @@
     "team2_name": "2nd T20I - 12 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch New Zealand Women face Bangladesh Women in the 2nd T20I. Catch all the action LIVE, only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1200,7 +1276,7 @@
     "team2_name": "Inter Kashi vs NorthEast United FC - 12 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch Inter Kashi take on NorthEast United FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1216,7 +1292,7 @@
     "team2_name": "UFC Fight Night - Oliveira vs Lopes - 13 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch Charles Oliveira and Diego Lopes clash in an electrifying UFC Fight Night main event, streaming LIVE only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1232,7 +1308,7 @@
     "team2_name": "Mumbai City FC vs East Bengal FC - 13 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch Mumbai City FC vs East Bengal FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1248,7 +1324,7 @@
     "team2_name": "Churchill Brothers FC vs FC Goa - 13 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797574566852",
+    "time": "1797598700128",
     "league_name": "Sports || Watch Churchill Brothers FC take on FC Goa in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
