@@ -11,7 +11,7 @@
     "live_links": [
       {
         "link_title": "WILLOW FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd?|drmScheme=clearkey&drmLicense=76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd?|drmScheme=clearkey&drmLicense=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
       },
       {
         "link_title": "TNT SPORTS FHD",
@@ -23,7 +23,7 @@
       },
       {
         "link_title": "WILLOW ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd?|drmScheme=clearkey&drmLicense=76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd?|drmScheme=clearkey&drmLicense=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
       },
       {
         "link_title": "TAPMAD FHD",
@@ -64,86 +64,50 @@
     ]
   },
   {
-    "team1_name": "WI-W",
-    "team2_name": "PAK-W",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/213120/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187808/image",
-    "time": "1797789600000",
-    "league_name": "Cricket || ICC Women's Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "FANCODE 2 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      }
-    ]
-  },
-  {
-    "team1_name": "Cardinals",
-    "team2_name": "Jets",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4412/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4427/image",
-    "time": "1797800700000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "NFL FHD",
-        "channel_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
-      },
-      {
-        "link_title": "NFL HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63097/load-playlist"
-      },
-      {
-        "link_title": "NFL (S-2)",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63098/load-playlist"
-      },
-      {
-        "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Cavaliers",
-    "team2_name": "Jazz",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3432/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3434/image",
-    "time": "1797807600000",
+    "team1_name": "Bucks",
+    "team2_name": "Warriors",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3410/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3428/image",
+    "time": "1797814800000",
     "league_name": "Basketball || NBA",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
     "category": "Basketball",
     "live_links": [
       {
         "link_title": "NBA HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63119/load-playlist"
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63128/load-playlist"
       }
     ]
   },
   {
-    "team1_name": "Grizzlies",
-    "team2_name": "Suns",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3415/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3416/image",
-    "time": "1797800400000",
+    "team1_name": "Celtics",
+    "team2_name": "Pistons",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3422/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3424/image",
+    "time": "1797814800000",
     "league_name": "Basketball || NBA",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "NBA FHD",
-        "channel_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
-      },
-      {
         "link_title": "NBA HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63100/load-playlist.m3u8"
-      },
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63127/load-playlist"
+      }
+    ]
+  },
+  {
+    "team1_name": "Clippers",
+    "team2_name": "Pacers",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3425/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3419/image",
+    "time": "1797822000000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
       {
-        "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.48/hls/UYYYAAAQQA.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -158,28 +122,12 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
-    "team1_name": "Heat",
-    "team2_name": "Kings",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3435/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3413/image",
-    "time": "1797807600000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "NOVA SPORTS FHD",
-        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63124/load-playlist"
       },
       {
-        "link_title": "NBA HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63115/load-playlist.m3u8"
+        "link_title": "NBA (S-2)",
+        "channel_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8"
       }
     ]
   },
@@ -194,17 +142,21 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63123/load-playlist"
+      },
+      {
+        "link_title": "NBA (S-2)",
+        "channel_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDoJrRDfX8A.m3u8"
       }
     ]
   },
   {
-    "team1_name": "Raiders",
-    "team2_name": "Broncos",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4390/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4418/image",
-    "time": "1797801900000",
+    "team1_name": "Vikings",
+    "team2_name": "Lions",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4423/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4419/image",
+    "time": "1797816000000",
     "league_name": "American football || NFL",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
     "category": "American football",
@@ -214,84 +166,24 @@
         "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
       },
       {
-        "link_title": "NFL HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63093/load-playlist.m3u8"
+        "link_title": "TSN 3 FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
       },
       {
-        "link_title": "NFL (S-2)",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63094/load-playlist"
-      }
-    ]
-  },
-  {
-    "team1_name": "Rams",
-    "team2_name": "Cowboys",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4387/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4392/image",
-    "time": "1797801900000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
+        "link_title": "TSN 4 FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+      },
+      {
+        "link_title": "TSN 5 FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+      },
       {
         "link_title": "SporTV 2 BR",
         "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
       },
       {
-        "link_title": "NFL HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63095/load-playlist.m3u8"
-      },
-      {
-        "link_title": "NFL (S-2)",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63096/load-playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Arizona Cardinals",
-    "team2_name": "New York Jets",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4412/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4427/image",
-    "time": "1797800700000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
-    "team1_name": "Las Vegas Raiders",
-    "team2_name": "Denver Broncos",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4390/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4418/image",
-    "time": "1797801900000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "TSN SPORTS - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-      }
-    ]
-  },
-  {
-    "team1_name": "Los Angeles Rams",
-    "team2_name": "Dallas Cowboys",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4387/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4392/image",
-    "time": "1797801900000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "SporTV BR - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        "link_title": "SKY TOP EVENT DE",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
       }
     ]
   },
@@ -311,15 +203,83 @@
       },
       {
         "link_title": "SonyLiv",
-        "channel_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8"
+        "channel_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Australia",
+    "team2_name": "New Zealand",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187746/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187755/image",
+    "time": "1797813000000",
+    "league_name": "Cricket || Trans-Tasman Trophy",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd?|drmScheme=clearkey&drmLicense=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
       },
       {
-        "link_title": "TNT SPORTS 2 - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        "link_title": "TNT SPORTS - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
       },
       {
-        "link_title": "TNT SPORTS 4 - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd?|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        "link_title": "FANCODE - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "link_title": "WILLOW - ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd?|drmScheme=clearkey&drmLicense=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
+      },
+      {
+        "link_title": "TAPMAD - AQ",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      },
+      {
+        "link_title": "TEN SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+      },
+      {
+        "link_title": "PTV SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Minnesota Vikings",
+    "team2_name": "Detroit Lions",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4423/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4419/image",
+    "time": "1797816000000",
+    "league_name": "American football || NFL",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "TSN SPORTS 1 - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+      },
+      {
+        "link_title": "TSN SPORTS 3 - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+      },
+      {
+        "link_title": "TSN SPORTS 4 - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+      },
+      {
+        "link_title": "TSN SPORTS 5 - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+      },
+      {
+        "link_title": "SporTV BR - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+      },
+      {
+        "link_title": "SKY TOP EVENT - AQ",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
       }
     ]
   },
@@ -328,7 +288,7 @@
     "team2_name": "Pakistan vs Thailand - 11 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744764",
+    "time": "1797821542755",
     "league_name": "Sports || Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -532,54 +492,6 @@
     ]
   },
   {
-    "team1_name": "Bucks",
-    "team2_name": "Warriors",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3410/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3428/image",
-    "time": "1797814800000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
-    "team1_name": "Celtics",
-    "team2_name": "Pistons",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3422/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3424/image",
-    "time": "1797814800000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
-    "team1_name": "Clippers",
-    "team2_name": "Pacers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3425/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3419/image",
-    "time": "1797822000000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
     "team1_name": "Formula 1",
     "team2_name": "Formula 1",
     "team1_logo_url": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
@@ -728,42 +640,6 @@
     ]
   },
   {
-    "team1_name": "Vikings",
-    "team2_name": "Lions",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4423/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4419/image",
-    "time": "1797816000000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "TSN 1 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-      },
-      {
-        "link_title": "TSN 3 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-      },
-      {
-        "link_title": "TSN 4 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-      },
-      {
-        "link_title": "TSN 5 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-      },
-      {
-        "link_title": "SporTV 2 BR",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-      },
-      {
-        "link_title": "SKY TOP EVENT DE",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      }
-    ]
-  },
-  {
     "team1_name": "WWE NXT",
     "team2_name": "WWE NXT",
     "team1_logo_url": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
@@ -876,62 +752,6 @@
       {
         "link_title": "UFC TV FHD",
         "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd?|drmScheme=clearkey&drmLicense=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47"
-      }
-    ]
-  },
-  {
-    "team1_name": "Australia",
-    "team2_name": "New Zealand",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187746/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187755/image",
-    "time": "1797813000000",
-    "league_name": "Cricket || Trans-Tasman Trophy",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd?|drmScheme=clearkey&drmLicense=76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
-      },
-      {
-        "link_title": "TNT SPORTS - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "link_title": "FANCODE - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "link_title": "WILLOW - ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd?|drmScheme=clearkey&drmLicense=76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
-      },
-      {
-        "link_title": "TAPMAD - AQ",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-      },
-      {
-        "link_title": "TEN SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-      },
-      {
-        "link_title": "PTV SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Minnesota Vikings",
-    "team2_name": "Detroit Lions",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4423/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4419/image",
-    "time": "1797816000000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1196,7 +1016,7 @@
     "team2_name": "AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch all the action from AfrAsia Bank Mauritius Open Day 2, LIVE on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1212,7 +1032,7 @@
     "team2_name": "India vs Indonesia - 11 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch India take on Indonesia in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1228,7 +1048,7 @@
     "team2_name": "2nd T20I - 12 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch New Zealand Women face Bangladesh Women in the 2nd T20I. Catch all the action LIVE, only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1244,7 +1064,7 @@
     "team2_name": "Inter Kashi vs NorthEast United FC - 12 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch Inter Kashi take on NorthEast United FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1260,7 +1080,7 @@
     "team2_name": "UFC Fight Night - Oliveira vs Lopes - 13 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch Charles Oliveira and Diego Lopes clash in an electrifying UFC Fight Night main event, streaming LIVE only on Sony LIV.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1276,7 +1096,7 @@
     "team2_name": "Mumbai City FC vs East Bengal FC - 13 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch Mumbai City FC vs East Bengal FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
@@ -1292,7 +1112,7 @@
     "team2_name": "Churchill Brothers FC vs FC Goa - 13 Dec 2026",
     "team1_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "team2_logo_url": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-    "time": "1797810744768",
+    "time": "1797821542756",
     "league_name": "Sports || Watch Churchill Brothers FC take on FC Goa in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
     "league_icon": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
     "category": "Sports",
