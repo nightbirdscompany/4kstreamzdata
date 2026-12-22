@@ -66,8 +66,20 @@
     "category": "Cricket",
     "live_links": [
       {
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd?|drmScheme=clearkey&drmLicense=f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a"
+      },
+      {
+        "link_title": "WILLOW ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd?|drmScheme=clearkey&drmLicense=f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a"
+      },
+      {
         "link_title": "SPORTSCAST",
         "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+      },
+      {
+        "link_title": "HOTSTAR (IND)",
+        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd"
       },
       {
         "link_title": "SERVER+ HD",
@@ -124,6 +136,126 @@
     ]
   },
   {
+    "team1_name": "India",
+    "team2_name": "Sri Lanka",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187765/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187756/image",
+    "time": "1797946200000",
+    "league_name": "Cricket || One Day International",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "TNT1UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "link_title": "SERVER+ HD",
+        "channel_url": "https://file.genoads.com/ch1.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Kasımpaşa",
+    "team2_name": "Malatya Yeşilyurt Belediyespor",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/6063/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/829847/image",
+    "time": "1797946200000",
+    "league_name": "Football || Türkiye Kupası",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.41/hls/FTTTAAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "IND",
+    "team2_name": "SL",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187765/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187756/image",
+    "time": "1797946200000",
+    "league_name": "Cricket || T20 International",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd?|drmScheme=clearkey&drmLicense=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+      },
+      {
+        "link_title": "TNT SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "link_title": "WILLOW ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd?|drmScheme=clearkey&drmLicense=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+      },
+      {
+        "link_title": "TAPMAD FHD",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+      },
+      {
+        "link_title": "TAPMAD2 FHD",
+        "channel_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.41/hls/OOOOAAAAAQA.m3u8"
+      },
+      {
+        "link_title": "HOTSTAR ENG (IND)",
+        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
+      },
+      {
+        "link_title": "HOTSTAR HIN (IND)",
+        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|drmScheme=clearkey&drmLicense=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
+      },
+      {
+        "link_title": "HOTSTAR TAM (IND)",
+        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?|drmScheme=clearkey&drmLicense=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0"
+      },
+      {
+        "link_title": "HOTSTAR TEL (IND)",
+        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?|drmScheme=clearkey&drmLicense=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22"
+      },
+      {
+        "link_title": "HOTSTAR KAN (IND)",
+        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?|drmScheme=clearkey&drmLicense=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e"
+      },
+      {
+        "link_title": "FANCODE (IND)",
+        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8"
+      },
+      {
+        "link_title": "STAR HIN (IND)",
+        "channel_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8"
+      },
+      {
+        "link_title": "SS HIN FHD (IND)",
+        "channel_url": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8"
+      },
+      {
+        "link_title": "STAR TAM (IND)",
+        "channel_url": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8"
+      },
+      {
+        "link_title": "STAR TEL (IND)",
+        "channel_url": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8"
+      },
+      {
+        "link_title": "WILLOW2 FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd?|drmScheme=clearkey&drmLicense=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436"
+      },
+      {
+        "link_title": "WILLOW2 ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd?|drmScheme=clearkey&drmLicense=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436"
+      }
+    ]
+  },
+  {
     "team1_name": "SA-W",
     "team2_name": "IND-W",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/213118/image",
@@ -160,50 +292,6 @@
     ]
   },
   {
-    "team1_name": "SIX",
-    "team2_name": "REN",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187764/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187761/image",
-    "time": "1797927300000",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?|drmScheme=clearkey&drmLicense=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
-      },
-      {
-        "link_title": "WILLOW ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?|drmScheme=clearkey&drmLicense=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
-      },
-      {
-        "link_title": "SKY CRICKET FHD",
-        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8"
-      },
-      {
-        "link_title": "PTV SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-      },
-      {
-        "link_title": "SandBrix HD",
-        "channel_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-      },
-      {
-        "link_title": "TEN SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-      },
-      {
-        "link_title": "TAPMAD FHD",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-      },
-      {
-        "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.41/hls/WWWWWAA.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "ISL",
     "team2_name": "ISL",
     "team1_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
@@ -224,26 +312,6 @@
       {
         "link_title": "SD SERVER",
         "channel_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "India",
-    "team2_name": "Sri Lanka",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187765/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187756/image",
-    "time": "1797946200000",
-    "league_name": "Cricket || One Day International",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "TNT1UK SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "link_title": "SERVER+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
       }
     ]
   },
@@ -2008,90 +2076,6 @@
       {
         "link_title": "SD SERVER",
         "channel_url": "http://193.47.62.55/hls/55GGG.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "IND",
-    "team2_name": "SL",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187765/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187756/image",
-    "time": "1797946200000",
-    "league_name": "Cricket || T20 International",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd?|drmScheme=clearkey&drmLicense=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
-      },
-      {
-        "link_title": "TNT SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-      },
-      {
-        "link_title": "WILLOW ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd?|drmScheme=clearkey&drmLicense=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
-      },
-      {
-        "link_title": "TAPMAD FHD",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-      },
-      {
-        "link_title": "TAPMAD2 FHD",
-        "channel_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
-      },
-      {
-        "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.41/hls/OOOOAAAAAQA.m3u8"
-      },
-      {
-        "link_title": "HOTSTAR ENG (IND)",
-        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
-      },
-      {
-        "link_title": "HOTSTAR HIN (IND)",
-        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|drmScheme=clearkey&drmLicense=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
-      },
-      {
-        "link_title": "HOTSTAR TAM (IND)",
-        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?|drmScheme=clearkey&drmLicense=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0"
-      },
-      {
-        "link_title": "HOTSTAR TEL (IND)",
-        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?|drmScheme=clearkey&drmLicense=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22"
-      },
-      {
-        "link_title": "HOTSTAR KAN (IND)",
-        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?|drmScheme=clearkey&drmLicense=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e"
-      },
-      {
-        "link_title": "FANCODE (IND)",
-        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8"
-      },
-      {
-        "link_title": "STAR HIN (IND)",
-        "channel_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8"
-      },
-      {
-        "link_title": "SS HIN FHD (IND)",
-        "channel_url": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8"
-      },
-      {
-        "link_title": "STAR TAM (IND)",
-        "channel_url": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8"
-      },
-      {
-        "link_title": "STAR TEL (IND)",
-        "channel_url": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8"
-      },
-      {
-        "link_title": "WILLOW2 FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd?|drmScheme=clearkey&drmLicense=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436"
-      },
-      {
-        "link_title": "WILLOW2 ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd?|drmScheme=clearkey&drmLicense=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436"
       }
     ]
   },
