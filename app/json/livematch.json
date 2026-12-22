@@ -332,34 +332,6 @@
     ]
   },
   {
-    "team1_name": "ISL",
-    "team2_name": "ISL",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "time": "1797939000000",
-    "league_name": "Football || Indian Super League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SonyLiv (ENG)",
-        "channel_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8"
-      },
-      {
-        "link_title": "SonyLiv (HIN)",
-        "channel_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8"
-      },
-      {
-        "link_title": "SonyLiv (BEN)",
-        "channel_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8"
-      },
-      {
-        "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.41/hls/FTTTAAAAAA.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "Beşiktaş JK",
     "team2_name": "Fenerbahçe Tarfin",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/6678/image",
@@ -588,22 +560,34 @@
     ]
   },
   {
-    "team1_name": "Inter",
-    "team2_name": "Lazio",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2697/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2699/image",
+    "team1_name": "Lazio",
+    "team2_name": "Inter",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2699/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2697/image",
     "time": "1797969600000",
     "league_name": "Football || Supercoppa Italiana",
     "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/341/image/dark",
     "category": "Football",
     "live_links": [
       {
-        "link_title": "PREMIER SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        "link_title": "PREMIERE SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+      },
+      {
+        "link_title": "DSPORTS + FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+      },
+      {
+        "link_title": "ITALIA1 SPORTS FHD",
+        "channel_url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd?|drmScheme=clearkey&drmLicense=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
       },
       {
         "link_title": "SPORT1 CZ FHD",
         "channel_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "link_title": "PREMIER SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
       },
       {
         "link_title": "Link 1",
