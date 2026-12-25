@@ -1,53 +1,5 @@
 [
   {
-    "team1_name": "Mohammedan SC",
-    "team2_name": "Chattogram City FC",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/233643/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/1150986/image",
-    "time": "1798187400000",
-    "league_name": "Football || Bangladesh Football League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "PWD SC",
-    "team2_name": "Bashundhara Kings",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/509474/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/264278/image",
-    "time": "1798187400000",
-    "league_name": "Football || Bangladesh Football League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Dhaka Wanderers Club",
-    "team2_name": "Bangladesh Police FC",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/375011/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/241598/image",
-    "time": "1798187400000",
-    "league_name": "Football || Bangladesh Football League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "D3 Trophy T20",
     "team2_name": "D3 Trophy T20",
     "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
@@ -71,7 +23,7 @@
       },
       {
         "link_title": "FANCODE [IND]",
-        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8"
+        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8"
       }
     ]
   },
@@ -86,8 +38,20 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "HD SERVER",
+        "channel_url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv"
+      },
+      {
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.41/hls/JUJUJUA.m3u8"
+      },
+      {
+        "link_title": "FHD STREAM",
+        "channel_url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8"
+      },
+      {
+        "link_title": "HD STREAM [BK[",
+        "channel_url": "https://live2.zktsva.app/live/289650.m3u8"
       }
     ]
   },
@@ -116,6 +80,38 @@
     ]
   },
   {
+    "team1_name": "Al Ittifaq",
+    "team2_name": "A'ali",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/213603/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/448068/image",
+    "time": "1798210800000",
+    "league_name": "Football || Bahraini Premier League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "http://193.47.62.41/hls/NJNJNJ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Manama",
+    "team2_name": "Al Najma",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/45478/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/45475/image",
+    "time": "1798210800000",
+    "league_name": "Football || Bahraini Premier League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "http://193.47.62.41/hls/NJNJNJA.m3u8"
+      }
+    ]
+  },
+  {
     "team1_name": "Shabab Al-Ahli Dubai",
     "team2_name": "Al-Wahda FC",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/264111/image",
@@ -127,7 +123,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "channel_url": "http://193.47.62.41/hls/JUJUJUA.m3u8"
       }
     ]
   },
@@ -143,7 +139,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211"
+        "channel_url": "http://193.47.62.55/hls/CCCC.m3u8"
       }
     ]
   },
@@ -175,7 +171,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209"
+        "channel_url": "http://193.47.62.55/hls/CCCC.m3u8"
       }
     ]
   },
@@ -207,7 +203,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216"
+        "channel_url": "http://193.47.62.55/hls/CCCC.m3u8"
       }
     ]
   },
