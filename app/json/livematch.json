@@ -1,41 +1,5 @@
 [
   {
-    "team1_name": "Philadelphia Eagles",
-    "team2_name": "Houston Texans",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4428/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4324/image",
-    "time": "1798161300000",
-    "league_name": "American football || NFL",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "TSN SPORTS - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-      },
-      {
-        "link_title": "TSN 3 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-      },
-      {
-        "link_title": "TSN 4 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-      },
-      {
-        "link_title": "TSN 5 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-      },
-      {
-        "link_title": "SKY TOP EVENT",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      },
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220"
-      }
-    ]
-  },
-  {
     "team1_name": "Mohammedan SC",
     "team2_name": "Chattogram City FC",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/233643/image",
@@ -112,6 +76,22 @@
     ]
   },
   {
+    "team1_name": "Al-Jazira",
+    "team2_name": "Al-Dhafra",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/8090/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/81305/image",
+    "time": "1798203000000",
+    "league_name": "Football || UAE Pro League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
     "team1_name": "ONE",
     "team2_name": "ONE",
     "team1_logo_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
@@ -132,6 +112,102 @@
       {
         "link_title": "BEIN SPORTS AQ",
         "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      }
+    ]
+  },
+  {
+    "team1_name": "Shabab Al-Ahli Dubai",
+    "team2_name": "Al-Wahda FC",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/264111/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/264115/image",
+    "time": "1798212900000",
+    "league_name": "Football || UAE Pro League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "New York Knicks",
+    "team2_name": "San Antonio Spurs",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3421/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3429/image",
+    "time": "1798218000000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211"
+      }
+    ]
+  },
+  {
+    "team1_name": "Chicago Bears",
+    "team2_name": "Green Bay Packers",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4391/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4420/image",
+    "time": "1798221600000",
+    "league_name": "American football || NFL",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Boston Celtics",
+    "team2_name": "Miami Heat",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3422/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3435/image",
+    "time": "1798227000000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209"
+      }
+    ]
+  },
+  {
+    "team1_name": "Denver Broncos",
+    "team2_name": "Buffalo Bills",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4418/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4414/image",
+    "time": "1798234200000",
+    "league_name": "American football || NFL",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Los Angeles Lakers",
+    "team2_name": "Philadelphia 76ers",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3427/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3420/image",
+    "time": "1798236000000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216"
       }
     ]
   },
@@ -236,6 +312,54 @@
     ]
   },
   {
+    "team1_name": "Minnesota Timberwolves",
+    "team2_name": "Oklahoma City Thunder",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3426/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3418/image",
+    "time": "1798246800000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=2ce346f411a6e9ef0f46146e2c4ecb0393184612-01-1798162214-1798108214"
+      }
+    ]
+  },
+  {
+    "team1_name": "Seattle Seahawks",
+    "team2_name": "Los Angeles Rams",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4430/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4387/image",
+    "time": "1798247700000",
+    "league_name": "American football || NFL",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Golden State Warriors",
+    "team2_name": "Denver Nuggets",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3428/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3417/image",
+    "time": "1798255800000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://khala.futvivosk.com/global/nba15/index.m3u8?token=6b51030a857e6df3ed2de942f8fe88fb4631acbc-41-1798162218-1798108218"
+      }
+    ]
+  },
+  {
     "team1_name": "South Africa",
     "team2_name": "England",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/187747/image",
@@ -268,6 +392,70 @@
       {
         "link_title": "TAPMAD - AQ",
         "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Rahmatganj MFS",
+    "team2_name": "Fortis FC",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/230294/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/375005/image",
+    "time": "1798273800000",
+    "league_name": "Football || Bangladesh Football League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Fakirerpool Young Men's Club",
+    "team2_name": "Brothers Union",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/238724/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/254080/image",
+    "time": "1798273800000",
+    "league_name": "Football || Bangladesh Football League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "City Club Dhaka",
+    "team2_name": "Abahani Limited Dhaka",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/1079783/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/246836/image",
+    "time": "1798273800000",
+    "league_name": "Football || Bangladesh Football League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Western Sydney Wanderers",
+    "team2_name": "Newcastle Jets",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/72926/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2934/image",
+    "time": "1798274400000",
+    "league_name": "Football || A-League Men",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SM IPTV Live",
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
       }
     ]
   },
