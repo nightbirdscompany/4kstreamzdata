@@ -1,189 +1,33 @@
 [
   {
-    "team1_name": "Melbourne City",
-    "team2_name": "Auckland FC",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/42210/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/800224/image",
-    "time": "1798354800000",
-    "league_name": "Football || A-League Men",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "category": "Football",
+    "team1_name": "Darts",
+    "team2_name": "Darts",
+    "team1_logo_url": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "team2_logo_url": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "time": "1798375500000",
+    "league_name": "Darts || Darts Live - WM",
+    "league_icon": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "category": "Darts",
     "live_links": [
       {
-        "link_title": "TNT SPORTS",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        "link_title": "DAZN EN AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd?|drmScheme=clearkey&drmLicense=e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37"
       },
       {
-        "link_title": "HD SERVER",
-        "channel_url": "https://live1080.nyxelledgepipeline.com/live/channel19.flv"
+        "link_title": "DAZN DE AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd?|drmScheme=clearkey&drmLicense=bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa"
+      },
+      {
+        "link_title": "SPORT 1 DE AQ",
+        "channel_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd?|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+      },
+      {
+        "link_title": "NOVA SPORT CZ AQ",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       },
       {
         "link_title": "SD STREAM",
-        "channel_url": "http://193.47.62.44/hls/QAQAQAAAA.m3u8"
-      },
-      {
-        "link_title": "FANCODE [IND]",
-        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4249881_english_hls_e64675073576642_1ta-di_h264/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "South Africa",
-    "team2_name": "England",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187747/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187757/image",
-    "time": "1798358400000",
-    "league_name": "Cricket || Basil D'Oliveira Trophy",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd?|drmScheme=clearkey&drmLicense=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-      },
-      {
-        "link_title": "FANCODE - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "link_title": "SKY CRICKET - AQ",
-        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
-      },
-      {
-        "link_title": "WILLOW S2 - AQ",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd?|drmScheme=clearkey&drmLicense=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-      },
-      {
-        "link_title": "EUROSPORT EN AQ",
-        "channel_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-      },
-      {
-        "link_title": "TAPMAD - AQ",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-      },
-      {
-        "link_title": "SD STREAM",
-        "channel_url": "http://193.47.62.44/hls/QAQAQAAAAAa.m3u8"
-      },
-      {
-        "link_title": "FANCODE AQ (IND)",
-        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Sydney Thunder",
-    "team2_name": "Melbourne Renegades",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187758/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187761/image",
-    "time": "1798359300000",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "WILLOW - AQ",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd?|drmScheme=clearkey&drmLicense=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-      },
-      {
-        "link_title": "WILLOW S2 - AQ",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd?|drmScheme=clearkey&drmLicense=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-      },
-      {
-        "link_title": "TAPMAD - AQ",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-      },
-      {
-        "link_title": "EUROSPORT EN AQ",
-        "channel_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-      },
-      {
-        "link_title": "PTV SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-      },
-      {
-        "link_title": "TEN SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-      },
-      {
-        "link_title": "SandBrix - HD",
-        "channel_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-      },
-      {
-        "link_title": "FANCODE [IND]",
-        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8"
-      },
-      {
-        "link_title": "SD STREAM",
-        "channel_url": "http://193.47.62.41/hls/FRFRFRa.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Adelaide United",
-    "team2_name": "Central Coast Mariners",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2946/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/5966/image",
-    "time": "1798362000000",
-    "league_name": "Football || A-League Men",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "TNT SPORTS",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "link_title": "HD SERVER",
-        "channel_url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv"
-      }
-    ]
-  },
-  {
-    "team1_name": "Modena",
-    "team2_name": "Palermo",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2706/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2715/image",
-    "time": "1798371000000",
-    "league_name": "Football || Serie B",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Heart of Midlothian",
-    "team2_name": "Hibernian",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2353/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2354/image",
-    "time": "1798372800000",
-    "league_name": "Football || Scottish Premiership",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "RSC Anderlecht",
-    "team2_name": "Sint-Truidense VV",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2900/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2895/image",
-    "time": "1798374600000",
-    "league_name": "Football || Pro League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "channel_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8"
       }
     ]
   },
@@ -198,8 +42,56 @@
     "category": "Cricket",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "http://193.47.62.41/hls/CZZZAAQQAA.m3u8"
+        "link_title": "WILLOW - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd?|drmScheme=clearkey&drmLicense=df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
+      },
+      {
+        "link_title": "TNT SPORTS - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "link_title": "WILLOW S2 - AQ",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd?|drmScheme=clearkey&drmLicense=df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
+      },
+      {
+        "link_title": "TAPMAD - AQ",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      },
+      {
+        "link_title": "SS HIN - [IND]",
+        "channel_url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?|drmScheme=clearkey&drmLicense=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f"
+      },
+      {
+        "link_title": "HOTSTAR HINDI - [IND]",
+        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|drmScheme=clearkey&drmLicense=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
+      },
+      {
+        "link_title": "SS EN - [IND]",
+        "channel_url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?|drmScheme=clearkey&drmLicense=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba"
+      },
+      {
+        "link_title": "SS TAM - [IND]",
+        "channel_url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?|drmScheme=clearkey&drmLicense=1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27"
+      },
+      {
+        "link_title": "SS TEL - [IND]",
+        "channel_url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?|drmScheme=clearkey&drmLicense=a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb"
+      },
+      {
+        "link_title": "HOTSTAR EN - [IND]",
+        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
+      },
+      {
+        "link_title": "HOTSTAR KAN - [IND]",
+        "channel_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?|drmScheme=clearkey&drmLicense=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
+      },
+      {
+        "link_title": "HOTSTAR TAM - [IND]",
+        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?|drmScheme=clearkey&drmLicense=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
+      },
+      {
+        "link_title": "HOTSTAR TEL - [IND]",
+        "channel_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?|drmScheme=clearkey&drmLicense=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
       },
       {
         "link_title": "WILLOW - AQ",
@@ -260,86 +152,6 @@
     ]
   },
   {
-    "team1_name": "Benetton Treviso",
-    "team2_name": "Zebre Rugby",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/21798/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/75331/image",
-    "time": "1798378200000",
-    "league_name": "Rugby || United Rugby Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Coventry City",
-    "team2_name": "Chelsea",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/11/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/38/image",
-    "time": "1798380000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=009f73d5c3d1cdc40d4061e537241a2382a94c55-33-1798389026-1798335026"
-      }
-    ]
-  },
-  {
-    "team1_name": "Ealing Trailfinders",
-    "team2_name": "Nottingham",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/109791/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/109847/image",
-    "time": "1798380000000",
-    "league_name": "Rugby || Champ Rugby",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029"
-      }
-    ]
-  },
-  {
-    "team1_name": "Chinnor",
-    "team2_name": "Rotherham Titans",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/555861/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/109851/image",
-    "time": "1798380000000",
-    "league_name": "Rugby || Champ Rugby",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Cremonese",
-    "team2_name": "Ascoli",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2761/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2707/image",
-    "time": "1798380000000",
-    "league_name": "Football || Serie B",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "KRC Genk",
     "team2_name": "Lommel SK",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2890/image",
@@ -350,8 +162,8 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.44/hls/NGGGA.m3u8"
       }
     ]
   },
@@ -366,8 +178,32 @@
     "category": "Rugby",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "PREMIER SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+      },
+      {
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.44/hls/JRRR.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "RC Vannes",
+    "team2_name": "Stade Rochelais",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/228613/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/43847/image",
+    "time": "1798383600000",
+    "league_name": "Rugby || France - Top 14",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/420/image/dark",
+    "category": "Rugby",
+    "live_links": [
+      {
+        "link_title": "PREMIER SPORTS AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.44/hls/NGGGAAAAA.m3u8"
       }
     ]
   },
@@ -382,8 +218,20 @@
     "category": "Rugby",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "TNT SPORTS",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "link_title": "NOVA SPORT CZ AQ",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.44/hls/JRRRAA.m3u8"
+      },
+      {
+        "link_title": "STAN SPORTS AQ (AUS)",
+        "channel_url": "https://fastlylive.stan.video/out/v1/live/live-7472604B/CENCxALL/timeline.mpd?|drmScheme=clearkey&drmLicense=9e95dc26198831eb8124ae3dfc836bca:8f26006a68af1e2f373be5ac1e1dd2fb"
       }
     ]
   },
@@ -398,8 +246,12 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "SPORTDIGITAL FUSSBALL AQ",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      },
+      {
+        "link_title": "LOW QUALITY",
+        "channel_url": "http://193.47.62.44/hls/JRRRAAAAQ.m3u8"
       }
     ]
   },
@@ -414,40 +266,44 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=28e9e57c985b10b8ed7d0596f1e3de2aa2edcaca-1a-1798389036-1798335036"
-      }
-    ]
-  },
-  {
-    "team1_name": "Al Khaldiya",
-    "team2_name": "Sitra",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/371631/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/117220/image",
-    "time": "1798387200000",
-    "league_name": "Football || Bahraini Premier League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-    "category": "Football",
-    "live_links": [
+        "link_title": "AFC TV - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/b76mmnb1hm/out/v1/5f400128218c4a179c2cf42df298d713/cenc.mpd?|drmScheme=clearkey&drmLicense=ae7e23b73174d7390818035b78213033:d7d71cd734c0e9ac60a77f30950ced5c"
+      },
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Al-Muharraq SC",
-    "team2_name": "Hidd",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/45474/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/45472/image",
-    "time": "1798387200000",
-    "league_name": "Football || Bahraini Premier League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-    "category": "Football",
-    "live_links": [
+        "link_title": "SPORTDIGITAL+ 1 FHD",
+        "channel_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
+      },
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "CANAL11 SPORTS HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63461/load-playlist-multi?"
+      },
+      {
+        "link_title": "TAPMAD - AQ",
+        "channel_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+      },
+      {
+        "link_title": "BeIN Arabic - AQ",
+        "channel_url": "https://streams.thefoxhole.app/live/203759/master.m3u8"
+      },
+      {
+        "link_title": "SM IPTV LIVE",
+        "channel_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63461\\/load-playlist-multi"
+      },
+      {
+        "link_title": "BeIN Arabic HD",
+        "channel_url": "https://ez.romera.site/coren/index.m3u8"
+      },
+      {
+        "link_title": "ARABIA HD",
+        "channel_url": "https://27day.publicvm.com/hls/2/index.m3u8"
+      },
+      {
+        "link_title": "HD SERVER",
+        "channel_url": "https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=296771534fa45cff233bb1b95d04cfa5&wsABSTime=1798428780"
+      },
+      {
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.44/hls/JNNNNA.m3u8"
       }
     ]
   },
@@ -462,8 +318,12 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "link_title": "LAB IT AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd?|drmScheme=clearkey&drmLicense=23f83b085d7818b8c694d0d6d2e03012:24007fe63eda8b13c7aa55b5a2868184"
+      },
+      {
+        "link_title": "LOW QUALITY",
+        "channel_url": "http://193.47.62.44/hls/JNNNNAA.m3u8"
       }
     ]
   },
@@ -478,8 +338,40 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029"
+        "link_title": "FUBO SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gucsct4dc/out/v1/59a70a7d623d49618c91bb0cf936cb69/cenc.mpd?|drmScheme=clearkey&drmLicense=33a514cea613d87ff9d66a631f479375:25bd84bc83618efcff6d3267bc578cc8"
+      },
+      {
+        "link_title": "USA TV FHD",
+        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd?|drmScheme=clearkey&drmLicense=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635"
+      },
+      {
+        "link_title": "SKY SPORTS EPL",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      },
+      {
+        "link_title": "SKY TOP EVENT",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+      },
+      {
+        "link_title": "USA NETWORK HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63483/load-playlist-multi?"
+      },
+      {
+        "link_title": "BeIN Arabic - AQ",
+        "channel_url": "https://streams.thefoxhole.app/live/198994/master.m3u8"
+      },
+      {
+        "link_title": "BeIN Arabic HD",
+        "channel_url": "https://cdn.ylpkooralive.online/live1/master.m3u8"
+      },
+      {
+        "link_title": "HD QUALITY",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY",
+        "channel_url": "http://193.47.62.50/hls/PPPPC.m3u8"
       }
     ]
   },
@@ -536,7 +428,7 @@
     "team2_name": "NFL REDZONE",
     "team1_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-    "time": "1798394400000",
+    "time": "1798394100000",
     "league_name": "American football || NFL | NFL REDZONE",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
     "category": "American football",
@@ -548,10 +440,6 @@
       {
         "link_title": "REDZONE FHD",
         "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?|drmScheme=clearkey&drmLicense=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857"
-      },
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/62551/load-playlist"
       },
       {
         "link_title": "SKY MIX  DE AQ",
@@ -571,7 +459,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=bab9e6fcc72ec2cca55a2af8e3a50f23af5242e1-fc-1798389020-1798335020"
+        "channel_url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=dd95093834a22dc5dd42b5646158d1fa8fda4fc5-ba-1798425034-1798371034"
       }
     ]
   },
@@ -603,7 +491,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=c1f007898f253f4098aac98447620279b647ee6f-6a-1798389018-1798335018"
+        "channel_url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=748882bee29537cd5a6419086392bc83090493dc-23-1798425031-1798371031"
       }
     ]
   },
@@ -651,23 +539,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=96ce50623e55212a77163b275bcbebabe6d9dac9-ed-1798389019-1798335019"
-      }
-    ]
-  },
-  {
-    "team1_name": "KV Mechelen",
-    "team2_name": "SV Zulte Waregem",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/5044/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2933/image",
-    "time": "1798395300000",
-    "league_name": "Football || Pro League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "SM IPTV Live",
-        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
+        "channel_url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=ef257542e1cfbeb6f26b2a62afb89c41edfb19e4-e6-1798425032-1798371032"
       }
     ]
   },
@@ -699,7 +571,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=0b6dddce89a1f4d787a7f6b8e2cd5479fe327b61-2a-1798389032-1798335032"
+        "channel_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=f7636be9f4add0474802658ed3663893734e0c15-e7-1798425055-1798371055"
       }
     ]
   },
@@ -747,7 +619,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=4d33b1e9e0b829aeab26f6df8efa5f46d59b0c43-ae-1798389006-1798335006"
+        "channel_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=5bfcc68c4011b86301518146ed7933c1a4a9b767-59-1798425014-1798371014"
       }
     ]
   },
@@ -779,7 +651,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=3b013e04018302b6fc7a55e401fdb09f067bb4e7-dc-1798389023-1798335023"
+        "channel_url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=e1e4828f34295fc3af1e31d77e1c92638371cc0b-3c-1798425036-1798371036"
       }
     ]
   },
@@ -811,7 +683,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=dc6618c9f2dcf61c7f7996c1e412979fe04a9914-49-1798389009-1798335009"
+        "channel_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=d5be6acba53ecfed71cfb5343e537a5cb0f8a5f7-a8-1798425016-1798371016"
       }
     ]
   },
@@ -827,7 +699,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=980d0ba7fc985a5c3fcaec0c2d5df025acf56083-42-1798389010-1798335010"
+        "channel_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=e7e0492515aa4fe4efeff5251f5e02aab15f392d-b8-1798425017-1798371017"
       }
     ]
   },
@@ -843,7 +715,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=1b8fc06fa5e8a9b374c2872c767e529908620241-e7-1798389010-1798335010"
+        "channel_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=8afc58cb2845ef1e7cffb70e0df48126501953ce-da-1798425017-1798371017"
       }
     ]
   },
@@ -859,7 +731,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=86b06ab837ab08bf9d3bc84d35a9beb9c2cea6c6-d5-1798389008-1798335008"
+        "channel_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=8ef45ada87d31ab074481d1c49a2183259816bf2-1f-1798425015-1798371015"
       }
     ]
   },
@@ -875,7 +747,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=2b8b0da52db8c3094651684f896e8723b9d807a1-ed-1798389007-1798335007"
+        "channel_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=a1eae97fcd4be81fc6da57e1e530ce460a50d845-0d-1798425014-1798371014"
       }
     ]
   },
@@ -891,7 +763,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8"
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
       }
     ]
   },
@@ -907,7 +779,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=9f06f3c722a4180c8c55cfae262c983b2ea360f4-59-1798389012-1798335012"
+        "channel_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=755f6244ca0bbd7eb3b3356ca4236268f5f67e48-be-1798425019-1798371019"
       }
     ]
   },
@@ -923,7 +795,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=7d4991fc538fba029dcad9d4dfcc221783a771ba-62-1798389011-1798335011"
+        "channel_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=9d35cacf66bc0607acfcb18dc89b2f958ee46046-81-1798425018-1798371018"
       }
     ]
   },
@@ -939,7 +811,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8"
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
       }
     ]
   },
@@ -955,7 +827,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8"
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
       }
     ]
   },
@@ -971,7 +843,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8"
+        "channel_url": "https://playztv.pages.dev/sss/index.m3u8"
       }
     ]
   },
@@ -1039,7 +911,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=fcb1b30de83fdd5cfd0cb354c66c30880c9d8cac-46-1798389013-1798335013"
+        "channel_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=cff331b3b544d2c31dd63edcf7e3c1465cdfab9c-3f-1798425020-1798371020"
       }
     ]
   },
@@ -1071,7 +943,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=81330fe411f4ea89cabaa45975ca314752481114-21-1798389024-1798335024"
+        "channel_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=5b6a760a9b01dad86c1bf96565e08ecc0e81b3bc-06-1798425037-1798371037"
       }
     ]
   },
@@ -1087,7 +959,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=55a60c2a1738262beb96766a87c2110b2013ceae-8f-1798389014-1798335014"
+        "channel_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=670b375b46e5c4dd3cda19b68b4ed443afed7ab8-08-1798425020-1798371020"
       }
     ]
   },
@@ -1103,7 +975,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=5ddd1a1f3912575d301b8b7d6b6310b9fda3af17-8a-1798389015-1798335015"
+        "channel_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=357320161e6c86a4dc6566cad3aa517f32c1f796-48-1798425022-1798371022"
       }
     ]
   },
@@ -1119,7 +991,7 @@
     "live_links": [
       {
         "link_title": "SM IPTV Live",
-        "channel_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=fc2a1efd793f7ecb34476c2c84dd0c3df4f4cac3-a7-1798389014-1798335014"
+        "channel_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=5f83718dc5699498e12f3adae46988851be8791b-77-1798425021-1798371021"
       }
     ]
   },
@@ -1148,6 +1020,50 @@
       {
         "link_title": "FANCODE [IND]",
         "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "South Africa",
+    "team2_name": "England",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187747/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187757/image",
+    "time": "1798444800000",
+    "league_name": "Cricket || Basil D'Oliveira Trophy",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "WILLOW AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd?|drmScheme=clearkey&drmLicense=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
+      },
+      {
+        "link_title": "FANCODE - AQ",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "link_title": "SKY CRICKET - AQ",
+        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+      },
+      {
+        "link_title": "WILLOW S2 - AQ",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd?|drmScheme=clearkey&drmLicense=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
+      },
+      {
+        "link_title": "EUROSPORT EN AQ",
+        "channel_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+      },
+      {
+        "link_title": "TAPMAD - AQ",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+      },
+      {
+        "link_title": "SD STREAM",
+        "channel_url": "http://193.47.62.44/hls/QAQAQAAAAAa.m3u8"
+      },
+      {
+        "link_title": "FANCODE AQ (IND)",
+        "channel_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8"
       }
     ]
   },
