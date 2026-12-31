@@ -1,10 +1,134 @@
 [
   {
-    "team1_name": "Kentucky",
-    "team2_name": "Penn State",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/47363/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4286/image",
-    "time": "1798660800000",
+    "team1_name": "Bulls",
+    "team2_name": "Celtics",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3409/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3422/image",
+    "time": "1798678800000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "NBA FHD",
+        "channel_url": "https://live-ng.kinescopecdn.net/844c3bee-0d3d-4781-ba22-19ed72fc00c8/master.m3u8"
+      },
+      {
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63720/load-playlist"
+      },
+      {
+        "link_title": "NBA (S-2)",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63717/load-playlist"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Jazz",
+    "team2_name": "Knicks",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3434/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3421/image",
+    "time": "1798682400000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "NBA FHD",
+        "channel_url": "https://live-ng.kinescopecdn.net/e371cc86-d91a-4979-9185-334d02510395/master.m3u8"
+      },
+      {
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63712/load-playlist"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Raptors",
+    "team2_name": "Wizards",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3433/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3431/image",
+    "time": "1798677000000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "TSN 1 FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+      },
+      {
+        "link_title": "TSN 4 FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+      },
+      {
+        "link_title": "NBA TV FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
+      },
+      {
+        "link_title": "NBA FHD (2)",
+        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
+      },
+      {
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63728/load-playlist"
+      },
+      {
+        "link_title": "NBA FHD",
+        "channel_url": "https://live-ng.kinescopecdn.net/307479d1-5749-4b34-9134-413adfad55bb/master.m3u8"
+      },
+      {
+        "link_title": "5Sport FHD",
+        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Suns",
+    "team2_name": "76ers",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3416/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3420/image",
+    "time": "1798682400000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "NBA FHD",
+        "channel_url": "https://live-ng.kinescopecdn.net/86ce9bd1-0714-4464-9f61-35017bb88203/master.m3u8"
+      },
+      {
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63719/load-playlist"
+      },
+      {
+        "link_title": "NBA (S-2)",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63718/load-playlist"
+      },
+      {
+        "link_title": "5Sport LIVE",
+        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Utah",
+    "team2_name": "Miami Hurricanes",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/47352/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/47357/image",
+    "time": "1798677000000",
     "league_name": "American football || NCAA Division FBS",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
     "category": "American football",
@@ -14,8 +138,56 @@
         "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
       },
       {
-        "link_title": "ESPN DEPORTES FHD",
-        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        "link_title": "CFB HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63714/load-playlist.m3u8"
+      },
+      {
+        "link_title": "CFB (2)",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63713/load-playlist.m3u8"
+      },
+      {
+        "link_title": "CFB (3)",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63736/load-playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Warriors",
+    "team2_name": "Rockets",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3428/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3412/image",
+    "time": "1798686000000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "NBA FHD",
+        "channel_url": "https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8"
+      },
+      {
+        "link_title": "NBA HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/9719745504/load-playlist"
+      },
+      {
+        "link_title": "NBA TV FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
+      },
+      {
+        "link_title": "NBA FHD (2)",
+        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
+      },
+      {
+        "link_title": "5Sport FHD",
+        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+      },
+      {
+        "link_title": "5Sport 4K",
+        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.59/hls/QAQAQAA.m3u8"
       }
     ]
   },
@@ -232,42 +404,6 @@
     ]
   },
   {
-    "team1_name": "AEW",
-    "team2_name": "AEW",
-    "team1_logo_url": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
-    "team2_logo_url": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
-    "time": "1798675200000",
-    "league_name": "Boxing || AEW Dynamite",
-    "league_icon": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-    "category": "Boxing",
-    "live_links": [
-      {
-        "link_title": "TSN SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd?|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-      },
-      {
-        "link_title": "FOX SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd?|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
-      }
-    ]
-  },
-  {
-    "team1_name": "Bulls",
-    "team2_name": "Celtics",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3409/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3422/image",
-    "time": "1798678800000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Formula 1",
     "team2_name": "Formula 1",
     "team1_logo_url": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
@@ -316,22 +452,6 @@
       {
         "link_title": "SKY F1 (ITALY)",
         "channel_url": "https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd?|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b"
-      }
-    ]
-  },
-  {
-    "team1_name": "Jazz",
-    "team2_name": "Knicks",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3434/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3421/image",
-    "time": "1798682400000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
       }
     ]
   },
@@ -392,54 +512,6 @@
     ]
   },
   {
-    "team1_name": "Pistons",
-    "team2_name": "Pelicans",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3424/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/5539/image",
-    "time": "1798675200000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Raptors",
-    "team2_name": "Wizards",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3433/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3431/image",
-    "time": "1798677000000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "TSN 1 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-      },
-      {
-        "link_title": "TSN 4 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-      },
-      {
-        "link_title": "NBA TV FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-      },
-      {
-        "link_title": "NBA FHD (2)",
-        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
-      },
-      {
-        "link_title": "5Sport FHD",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-      }
-    ]
-  },
-  {
     "team1_name": "SmackDown",
     "team2_name": "SmackDown",
     "team1_logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
@@ -460,66 +532,6 @@
       {
         "link_title": "SD SERVER",
         "channel_url": "http://193.47.62.44/hls/kyyyA.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Suns",
-    "team2_name": "76ers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3416/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3420/image",
-    "time": "1798682400000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "5Sport LIVE",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Utah",
-    "team2_name": "Miami Hurricanes",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/47352/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/47357/image",
-    "time": "1798677000000",
-    "league_name": "American football || NCAA Division FBS",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "TSN 3 FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-      }
-    ]
-  },
-  {
-    "team1_name": "Warriors",
-    "team2_name": "Rockets",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3428/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3412/image",
-    "time": "1798686000000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "NBA TV FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-      },
-      {
-        "link_title": "NBA FHD (2)",
-        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
-      },
-      {
-        "link_title": "5Sport FHD",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-      },
-      {
-        "link_title": "5Sport 4K",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8"
       }
     ]
   },
