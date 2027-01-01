@@ -1,53 +1,349 @@
 [
   {
-    "team1_name": "REN",
-    "team2_name": "SIX",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187761/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187764/image",
-    "time": "1798779600000",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "team1_name": "D3 T20",
+    "team2_name": "D3 T20",
+    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "time": "1798807500000",
+    "league_name": "Cricket || D3 T20 Trophy",
+    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
     "category": "Cricket",
     "live_links": [
       {
-        "link_title": "WILLOW FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd?|drmScheme=clearkey&drmLicense=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
+        "link_title": "T SPORTS HD",
+        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
       },
       {
-        "link_title": "FOX CRICKET FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd?|drmScheme=clearkey&drmLicense=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
-      },
-      {
-        "link_title": "FANCODE FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "link_title": "WILLOW ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd?|drmScheme=clearkey&drmLicense=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
-      },
-      {
-        "link_title": "SKY CRICKET FHD",
-        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8"
-      },
-      {
-        "link_title": "TEN SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-      },
-      {
-        "link_title": "TAPMAD FHD",
-        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-      },
-      {
-        "link_title": "PTV SPORTS HD",
-        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-      },
-      {
-        "link_title": "EUROSPORT HD",
-        "channel_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-      },
+        "link_title": "T SPORTS SD",
+        "channel_url": "http://80.97.161.64/r/d3/master.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Abha",
+    "team2_name": "Al-Fateh",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/168090/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/56023/image",
+    "time": "1798807800000",
+    "league_name": "Football || Saudi Pro League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+    "category": "Football",
+    "live_links": [
       {
         "link_title": "SD SERVER",
-        "channel_url": "http://193.47.62.50/hls/SSSSAA.m3u8"
+        "channel_url": "http://193.47.62.55/hls/BSSSAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Barnsley",
+    "team2_name": "Notts County",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/23/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/56/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Birmingham",
+    "team2_name": "Portsmouth",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/9/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Blackpool",
+    "team2_name": "Doncaster",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/67/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/84/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Bristol City",
+    "team2_name": "West Ham",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/58/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/37/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Bromley",
+    "team2_name": "Stevenage",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/180/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/133/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Derby",
+    "team2_name": "Blackburn",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/27/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/46/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Leyton Orient",
+    "team2_name": "Oxford Utd",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/83/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/95/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Middlesbrough",
+    "team2_name": "Preston",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/36/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/21/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Neom",
+    "team2_name": "Al-Ahli",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/530631/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/34469/image",
+    "time": "1798812000000",
+    "league_name": "Football || Saudi Pro League",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "FOX SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd?|drmScheme=clearkey&drmLicense=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621"
+      },
+      {
+        "link_title": "FOX DEPORTES FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+      },
+      {
+        "link_title": "SportDigital FussBall",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Norwich",
+    "team2_name": "Lincoln",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/263/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/92/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.59/hls/LVVVA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Reading",
+    "team2_name": "MK Dons",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/28/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Southampton",
+    "team2_name": "Cardiff",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/45/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/61/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.50/hls/IBBBA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Swansea",
+    "team2_name": "Charlton",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/74/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/47/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Watford",
+    "team2_name": "QPR",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/24/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/1/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.59/hls/LVVVAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "West Brom",
+    "team2_name": "Stoke",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/8/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/29/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.50/hls/IBBBAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Wigan",
+    "team2_name": "Bradford",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/49/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/22/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Wimbledon",
+    "team2_name": "Peterborough Utd",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/23957/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/54/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Wrexham",
+    "team2_name": "Bolton",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/64/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/5/image",
+    "time": "1798815600000",
+    "league_name": "Football || Championship",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "beIN ENGLISH FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      }
+    ]
+  },
+  {
+    "team1_name": "Wycombe",
+    "team2_name": "Leicester",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/62/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/31/image",
+    "time": "1798815600000",
+    "league_name": "Football || League One",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
       }
     ]
   },
@@ -100,42 +396,6 @@
       {
         "link_title": "SD SERVER",
         "channel_url": "http://193.47.62.44/hls/55666.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "D3 T20",
-    "team2_name": "D3 T20",
-    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "time": "1798789500000",
-    "league_name": "Cricket || D3 T20 Trophy",
-    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "T SPORTS HD",
-        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-      },
-      {
-        "link_title": "T SPORTS SD",
-        "channel_url": "http://80.97.161.64/r/d3/master.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "HEA",
-    "team2_name": "HUR",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/187736/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/187759/image",
-    "time": "1798791300000",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
       }
     ]
   },
@@ -206,24 +466,44 @@
     "category": "Cricket",
     "live_links": [
       {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Abha",
-    "team2_name": "Al-Fateh",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/168090/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/56023/image",
-    "time": "1798807800000",
-    "league_name": "Football || Saudi Pro League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-    "category": "Football",
-    "live_links": [
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd?|drmScheme=clearkey&drmLicense=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
+      },
       {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
+        "link_title": "FOX CRICKET FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd?|drmScheme=clearkey&drmLicense=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
+      },
+      {
+        "link_title": "FANCODE2 FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "link_title": "WILLOW ALT",
+        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd?|drmScheme=clearkey&drmLicense=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
+      },
+      {
+        "link_title": "SKY CRICKET FHD",
+        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8"
+      },
+      {
+        "link_title": "TEN SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+      },
+      {
+        "link_title": "TAPMAD FHD",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+      },
+      {
+        "link_title": "PTV SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      },
+      {
+        "link_title": "EUROSPORT HD",
+        "channel_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+      },
+      {
+        "link_title": "SD SERVER",
+        "channel_url": "http://193.47.62.50/hls/SSSSAA.m3u8"
       }
     ]
   },
@@ -283,54 +563,6 @@
     "time": "1798902000000",
     "league_name": "Football || Premier League",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Barnsley",
-    "team2_name": "Notts County",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/23/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/56/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Birmingham",
-    "team2_name": "Portsmouth",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/9/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Blackpool",
-    "team2_name": "Doncaster",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/67/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/84/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
     "category": "Football",
     "live_links": [
       {
@@ -404,38 +636,6 @@
     ]
   },
   {
-    "team1_name": "Bristol City",
-    "team2_name": "West Ham",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/58/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/37/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Bromley",
-    "team2_name": "Stevenage",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/180/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/133/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Burnley",
     "team2_name": "Sheffield Utd",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/6/image",
@@ -459,22 +659,6 @@
     "time": "1798889400000",
     "league_name": "Football || Serie A",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Derby",
-    "team2_name": "Blackburn",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/27/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/46/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
     "category": "Football",
     "live_links": [
       {
@@ -672,22 +856,6 @@
     ]
   },
   {
-    "team1_name": "Leyton Orient",
-    "team2_name": "Oxford Utd",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/83/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/95/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Liverpool",
     "team2_name": "Coventry",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/44/image",
@@ -736,38 +904,6 @@
     ]
   },
   {
-    "team1_name": "Middlesbrough",
-    "team2_name": "Preston",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/36/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/21/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Millwall",
-    "team2_name": "Wolves",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/25/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3/image",
-    "time": "1798806600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Monaco",
     "team2_name": "Nice",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/1653/image",
@@ -800,38 +936,6 @@
     ]
   },
   {
-    "team1_name": "Neom",
-    "team2_name": "Al-Ahli",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/530631/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/34469/image",
-    "time": "1798812000000",
-    "league_name": "Football || Saudi Pro League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Norwich",
-    "team2_name": "Lincoln",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/263/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/92/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Rayo Vallecano",
     "team2_name": "Atlético Madrid",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/2818/image",
@@ -839,22 +943,6 @@
     "time": "1798894800000",
     "league_name": "Football || LaLiga",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Reading",
-    "team2_name": "MK Dons",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/28/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
     "category": "Football",
     "live_links": [
       {
@@ -896,22 +984,6 @@
     ]
   },
   {
-    "team1_name": "Southampton",
-    "team2_name": "Cardiff",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/45/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/61/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Sunderland",
     "team2_name": "Hull",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/41/image",
@@ -919,22 +991,6 @@
     "time": "1798902000000",
     "league_name": "Football || Premier League",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Swansea",
-    "team2_name": "Charlton",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/74/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/47/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
     "category": "Football",
     "live_links": [
       {
@@ -1024,22 +1080,6 @@
     ]
   },
   {
-    "team1_name": "Watford",
-    "team2_name": "QPR",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/24/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/1/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Wellington",
     "team2_name": "Newcastle Jets",
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/7568/image",
@@ -1047,102 +1087,6 @@
     "time": "1798862400000",
     "league_name": "Football || A-League Men",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "West Brom",
-    "team2_name": "Stoke",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/8/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/29/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Western Sydney",
-    "team2_name": "Macarthur",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/72926/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/371682/image",
-    "time": "1798790400000",
-    "league_name": "Football || A-League Men",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Wigan",
-    "team2_name": "Bradford",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/49/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/22/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Wimbledon",
-    "team2_name": "Peterborough Utd",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/23957/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/54/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Wrexham",
-    "team2_name": "Bolton",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/64/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/5/image",
-    "time": "1798815600000",
-    "league_name": "Football || Championship",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Wycombe",
-    "team2_name": "Leicester",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/62/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/31/image",
-    "time": "1798815600000",
-    "league_name": "Football || League One",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
     "category": "Football",
     "live_links": [
       {
@@ -1404,22 +1348,6 @@
       {
         "link_title": "Link 1",
         "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "One Friday Fights",
-    "team2_name": "One Friday Fights",
-    "team1_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-    "team2_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-    "time": "1798804800000",
-    "league_name": "Boxing || One Friday Fights",
-    "league_icon": "https://iili.io/FDjaT1R.md.png",
-    "category": "Boxing",
-    "live_links": [
-      {
-        "link_title": "One Fight FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd?|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
       }
     ]
   },
