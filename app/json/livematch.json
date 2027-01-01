@@ -1,58 +1,42 @@
 [
   {
-    "team1_name": "Al-Ittihad",
-    "team2_name": "Al-Taawoun",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/34315/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/56021/image",
-    "time": "1798736400000",
-    "league_name": "Football || Saudi Pro League",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "FOX DEPORTES FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-      },
-      {
-        "link_title": "FOX SOCCER+ HD",
-        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd?|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-      }
-    ]
-  },
-  {
-    "team1_name": "Hornets",
-    "team2_name": "Spurs",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3430/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3429/image",
-    "time": "1798740000000",
+    "team1_name": "Kings",
+    "team2_name": "Nets",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3413/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3436/image",
+    "time": "1798758000000",
     "league_name": "Basketball || NBA",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "NBA TV FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-      },
-      {
-        "link_title": "NBA FHD (2)",
-        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
-      },
-      {
-        "link_title": "5Sport FHD",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-      },
-      {
-        "link_title": "HD SERVER",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63753/load-playlist.m3u8"
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
       }
     ]
   },
   {
-    "team1_name": "Nebraska",
-    "team2_name": "Florida",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4282/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/47359/image",
-    "time": "1798736400000",
+    "team1_name": "Missouri",
+    "team2_name": "Baylor",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4314/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4359/image",
+    "time": "1798763400000",
+    "league_name": "American football || NCAA Division FBS",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+    "category": "American football",
+    "live_links": [
+      {
+        "link_title": "Link 1",
+        "channel_url": "https://no.link"
+      }
+    ]
+  },
+  {
+    "team1_name": "Ole Miss",
+    "team2_name": "USC",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4385/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4290/image",
+    "time": "1798749900000",
     "league_name": "American football || NCAA Division FBS",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
     "category": "American football",
@@ -60,14 +44,26 @@
       {
         "link_title": "ESPN DEPORTES FHD",
         "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      }
+    ]
+  },
+  {
+    "team1_name": "Timberwolves",
+    "team2_name": "Nuggets",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3426/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3417/image",
+    "time": "1798750800000",
+    "league_name": "Basketball || NBA",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "HD SERVER",
+        "channel_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8"
       },
       {
-        "link_title": "CFB HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63750/load-playlist.m3u8"
-      },
-      {
-        "link_title": "CFB (2)",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63751/load-playlist.m3u8"
+        "link_title": "LOW QUALITY",
+        "channel_url": "http://193.47.62.41/hls/SBBBAAA.m3u8"
       }
     ]
   },
@@ -724,22 +720,6 @@
     ]
   },
   {
-    "team1_name": "Cavaliers",
-    "team2_name": "Clippers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3432/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3425/image",
-    "time": "1798747200000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "Formula 1",
     "team2_name": "Formula 1",
     "team1_logo_url": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
@@ -792,54 +772,6 @@
     ]
   },
   {
-    "team1_name": "Hawks",
-    "team2_name": "Bucks",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3423/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3410/image",
-    "time": "1798747200000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Kings",
-    "team2_name": "Nets",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3413/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3436/image",
-    "time": "1798758000000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Missouri",
-    "team2_name": "Baylor",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4314/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4359/image",
-    "time": "1798763400000",
-    "league_name": "American football || NCAA Division FBS",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
     "team1_name": "MotoGP",
     "team2_name": "MotoGP",
     "team1_logo_url": "https://i.ibb.co/6chYXnTd/mgpp.png",
@@ -880,22 +812,6 @@
     ]
   },
   {
-    "team1_name": "Ole Miss",
-    "team2_name": "USC",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4385/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4290/image",
-    "time": "1798749900000",
-    "league_name": "American football || NCAA Division FBS",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "ESPN DEPORTES FHD",
-        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-      }
-    ]
-  },
-  {
     "team1_name": "One Friday Fights",
     "team2_name": "One Friday Fights",
     "team1_logo_url": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
@@ -908,22 +824,6 @@
       {
         "link_title": "One Fight FHD",
         "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd?|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
-      }
-    ]
-  },
-  {
-    "team1_name": "Pacers",
-    "team2_name": "Magic",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3419/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3437/image",
-    "time": "1798747200000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
       }
     ]
   },
@@ -997,22 +897,6 @@
     "team1_logo_url": "https://img.sofascore.com/api/v1/team/3418/image",
     "team2_logo_url": "https://img.sofascore.com/api/v1/team/3435/image",
     "time": "1798765200000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Link 1",
-        "channel_url": "https://no.link"
-      }
-    ]
-  },
-  {
-    "team1_name": "Timberwolves",
-    "team2_name": "Nuggets",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3426/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3417/image",
-    "time": "1798750800000",
     "league_name": "Basketball || NBA",
     "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
     "category": "Basketball",
