@@ -1,65 +1,481 @@
 [
   {
-    "team1_name": "WWE Friday Night SmackDown",
-    "team2_name": "WWE Friday Night SmackDown",
-    "team1_logo_url": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-    "team2_logo_url": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-    "time": "1798848000000",
-    "league_name": "Boxing || WWE Friday Night SmackDown",
-    "league_icon": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-    "category": "Boxing",
+    "team1_name": "Diriyah",
+    "team2_name": "Al-Shabab",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/853574/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/34313/image",
+    "time": "1798901700000",
+    "league_name": "Football || Saudi Pro League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+    "category": "Football",
     "live_links": [
       {
-        "link_title": "USA TV FHD",
-        "channel_url": "https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd?|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f"
-      },
-      {
-        "link_title": "USA NETWORK HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8"
-      },
-      {
-        "link_title": "5Sport PLUS",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8"
-      },
-      {
-        "link_title": "WWE LIVE FHD 2",
-        "channel_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
-      },
-      {
-        "link_title": "WWE LIVE FHD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?&.m3u8"
-      },
-      {
-        "link_title": "WWE LIVE FHD 3",
-        "channel_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
-      },
-      {
-        "link_title": "WWE SMACK+ HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/58881/load-playlist?&.m3u8"
-      },
-      {
-        "link_title": "USA TV (US VPN)",
-        "channel_url": "https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd?|drmScheme=clearkey&drmLicense=58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41"
-      },
-      {
-        "link_title": "HD QUALITY SMACK",
-        "channel_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/U666AAA.m3u8"
       }
     ]
   },
   {
-    "team1_name": "Rider Broncs",
-    "team2_name": "Fairfield Stags",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/86830/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/86680/image",
-    "time": "1798848000000",
-    "league_name": "Basketball || NCAA Men's Division I",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-    "category": "Basketball",
+    "team1_name": "EPL Goal Rush",
+    "team2_name": "EPL Goal Rush",
+    "team1_logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
+    "team2_logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
+    "time": "1798901760000",
+    "league_name": "Football || Premier League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "SKY SPORTS EPL FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      },
+      {
+        "link_title": "FOX SPORTS PL FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd?|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+      },
+      {
+        "link_title": "SKY SPORTS EPL - FHD",
+        "channel_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme="
+      },
+      {
+        "link_title": "FUBO SPORTS CA FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd?|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
+      }
+    ]
+  },
+  {
+    "team1_name": "Sunderland",
+    "team2_name": "Hull City",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/41/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/96/image",
+    "time": "1798902000000",
+    "league_name": "Football || Premier League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "FUBO SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd?|drmScheme=clearkey&drmLicense=7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877"
+      },
+      {
+        "link_title": "HD QUALITY",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63872/load-playlist-multi?&.m3u8"
+      },
+      {
+        "link_title": "HD QUALITY 2",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.44/hls/GFFFAAAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Nottingham Forest",
+    "team2_name": "Fulham",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/14/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/43/image",
+    "time": "1798902000000",
+    "league_name": "Football || Premier League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "FUBO SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd?|drmScheme=clearkey&drmLicense=30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c"
+      },
+      {
+        "link_title": "HD QUALITY",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63874/load-playlist-multi?&.m3u8"
+      },
+      {
+        "link_title": "HD QUALITY 2",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.50/hls/GFFFAAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Arsenal",
+    "team2_name": "Ipswich Town",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/42/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/32/image",
+    "time": "1798902000000",
+    "league_name": "Football || Premier League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "PEACOCK ENG FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xqziwhewkt/out/v1/eac4e8d887314281ba148d8bf639177e/cenc.mpd?|drmScheme=clearkey&drmLicense=f2a3d3c4790ddee71d28ac6e87c40d02:9fe8ba6434ed9fe0f9934f119f5b1379"
+      },
+      {
+        "link_title": "FUBO SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd?|drmScheme=clearkey&drmLicense=d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e"
+      },
+      {
+        "link_title": "SKY SPORT PL FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd?|drmScheme=clearkey&drmLicense=91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad"
+      },
+      {
+        "link_title": "CazéTV BR FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+      },
+      {
+        "link_title": "HD QUALITY",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63875/load-playlist-multi?&.m3u8"
+      },
+      {
+        "link_title": "HD QUALITY 2",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.44/hls/GFFFA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Liverpool FC",
+    "team2_name": "Coventry City",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/44/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/11/image",
+    "time": "1798902000000",
+    "league_name": "Football || Premier League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "FUBO SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd?|drmScheme=clearkey&drmLicense=aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490"
+      },
+      {
+        "link_title": "USA NETWORK HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63873/load-playlist-multi?&.m3u8"
+      },
+      {
+        "link_title": "HD QUALITY 2",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.44/hls/GFFFAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Brentford",
+    "team2_name": "Crystal Palace",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/50/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/7/image",
+    "time": "1798902000000",
+    "league_name": "Football || Premier League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "PEACOCK ENG FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ekoqutyef3/out/v1/1bfef20a9295439895b1d2b183e95a02/cenc.mpd?|drmScheme=clearkey&drmLicense=fb478828114da2bff3581fdf9a21b6d8:83c5fd747baa26139497850774816ead"
+      },
+      {
+        "link_title": "FUBO SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd?|drmScheme=clearkey&drmLicense=8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1"
+      },
+      {
+        "link_title": "SKY SPORT PL FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1bvd8p4y2q/out/v1/39b9b2e719d7443daca31c6c2947720c/cenc.mpd?|drmScheme=clearkey&drmLicense=88f6de1b170a7d97d782387dd54866c6:483700e4fbbfe6774d25c6e11180e78b"
+      },
+      {
+        "link_title": "HD QUALITY",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63876/load-playlist-multi?&.m3u8"
+      },
+      {
+        "link_title": "HD QUALITY 2",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.41/hls/GFFFAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Heart of Midlothian",
+    "team2_name": "Kilmarnock",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2353/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2347/image",
+    "time": "1798902000000",
+    "league_name": "Football || Scottish Premiership",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+    "category": "Football",
     "live_links": [
       {
         "link_title": "STREAM+ HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63855/load-playlist-multi?&.m3u8"
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557682_gqzm.m3u8?auth_key=1798904849-0-0-953dab839a384d29c0a841cbd2c0edd8&token=dbc646131e73fd53&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/B555AAAAQQ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Falkirk FC",
+    "team2_name": "Hibernian",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2363/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2354/image",
+    "time": "1798902000000",
+    "league_name": "Football || Scottish Premiership",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557681_gqzm.m3u8?auth_key=1798904849-0-0-96352e1725aab379232f51216160172e&token=6b176b4bf0f86dff&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/B555AAAAQ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Motherwell",
+    "team2_name": "St. Johnstone",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2346/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2348/image",
+    "time": "1798902000000",
+    "league_name": "Football || Scottish Premiership",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557683_gqzm.m3u8?auth_key=1798904976-0-0-19b8fd1fc8efa53ddaa611a70c6e47e6&token=6f9615e01361c089&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/B555AAAAQQQ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Stockport County",
+    "team2_name": "Burton Albion",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/10/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/134/image",
+    "time": "1798902000000",
+    "league_name": "Football || League One",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/B555AAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Plymouth Argyle",
+    "team2_name": "Luton Town",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/71/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/72/image",
+    "time": "1798902000000",
+    "league_name": "Football || League One",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/B555AAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Cambridge United",
+    "team2_name": "Mansfield Town",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/63/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/70/image",
+    "time": "1798902000000",
+    "league_name": "Football || League One",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/B555AA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Northampton Town",
+    "team2_name": "Bristol Rovers",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/57/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/76/image",
+    "time": "1798902000000",
+    "league_name": "Football || League Two",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/B555A.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Gillingham",
+    "team2_name": "Exeter City",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/20/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/86/image",
+    "time": "1798902000000",
+    "league_name": "Football || League Two",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/B555.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Zebre Rugby",
+    "team2_name": "Glasgow Warriors",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/75331/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4214/image",
+    "time": "1798902000000",
+    "league_name": "Rugby || United Rugby Championship",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+    "category": "Rugby",
+    "live_links": [
+      {
+        "link_title": "PREMIERE2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/M999AA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Scarlets",
+    "team2_name": "Dragons",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4205/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/8084/image",
+    "time": "1798902000000",
+    "league_name": "Rugby || United Rugby Championship",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+    "category": "Rugby",
+    "live_links": [
+      {
+        "link_title": "PREMIER1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/M999.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Sharks",
+    "team2_name": "Fidelity ADT Lions",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4187/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4184/image",
+    "time": "1798902000000",
+    "league_name": "Rugby || United Rugby Championship",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+    "category": "Rugby",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "http://193.47.62.55/hls/M999A.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Saracens",
+    "team2_name": "Bath Rugby",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4197/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4196/image",
+    "time": "1798902300000",
+    "league_name": "Rugby || Prem Rugby",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+    "category": "Rugby",
+    "live_links": [
+      {
+        "link_title": "TNT1UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/QLLLA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Levante UD",
+    "team2_name": "Valencia",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2849/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2828/image",
+    "time": "1798902900000",
+    "league_name": "Football || LaLiga",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "DAZN SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bnib04qkfn/out/v1/a57d42e67ddc4cd8a11d19dd481d50ea/cenc.mpd?|drmScheme=clearkey&drmLicense=1b2a6db6c621a9bda4ab61788085f0c9:08574671610c85f0effd482e09041c4b"
+      },
+      {
+        "link_title": "BeIN2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "link_title": "DSPORTS + FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+      },
+      {
+        "link_title": "beIN ENGLISH LaLiga- FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd?|drmScheme=clearkey&drmLicense=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305"
+      },
+      {
+        "link_title": "ESPN DEPORTES+ FHD",
+        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      },
+      {
+        "link_title": "ESPN DEPORTES HD",
+        "channel_url": "https://chatgpt.hereisman.net/playlist/63877/load-playlist-multi?&.m3u8"
+      },
+      {
+        "link_title": "T SPORTS HD",
+        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/QLLLAAA.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Girona FC",
+    "team2_name": "CE Sabadell",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/24264/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/24335/image",
+    "time": "1798902900000",
+    "league_name": "Football || LaLiga 2",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "LaLiga Hypermotion",
+        "channel_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   },
@@ -68,7 +484,7 @@
     "team2_name": "TENNIS | EVENTO",
     "team1_logo_url": "https://i.ibb.co/jPv7P49q/Sktenn.png",
     "team2_logo_url": "https://i.ibb.co/jPv7P49q/Sktenn.png",
-    "time": "1798848300000",
+    "time": "1798903200000",
     "league_name": "Other || TENNIS | EVENTO",
     "league_icon": "https://i.ibb.co/jPv7P49q/Sktenn.png",
     "category": "Other",
@@ -88,274 +504,14 @@
     ]
   },
   {
-    "team1_name": "Toronto Raptors",
-    "team2_name": "Los Angeles Clippers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3433/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3425/image",
-    "time": "1798849800000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "TSN4 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-      },
-      {
-        "link_title": "TSN5 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-      },
-      {
-        "link_title": "SERVER+ HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63857/load-playlist-multi?&.m3u8"
-      },
-      {
-        "link_title": "SPORTSCAST",
-        "channel_url": "https://live-ng.kinescopecdn.net/b76744ad-cbf1-4780-b0d8-7c7c0ec34393/master.m3u8"
-      },
-      {
-        "link_title": "LOW QUALITY (USE VPN)",
-        "channel_url": "http://193.47.62.59/hls/NOOOA.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Detroit Pistons",
-    "team2_name": "Orlando Magic",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3424/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3437/image",
-    "time": "1798849800000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "NBA TV FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-      },
-      {
-        "link_title": "NBA FHD (2)",
-        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https"
-      },
-      {
-        "link_title": "SERVER+ HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63856/load-playlist-multi?&.m3u8"
-      },
-      {
-        "link_title": "SPORTSCAST",
-        "channel_url": "https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8"
-      },
-      {
-        "link_title": "LOW QUALITY (USE VPN)",
-        "channel_url": "http://193.47.62.50/hls/NOOO.m3u8"
-      },
-      {
-        "link_title": "5Sport STARS",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Milwaukee Bucks",
-    "team2_name": "Philadelphia 76ers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3410/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3420/image",
-    "time": "1798851600000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "SERVER+ HD",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63861/load-playlist-multi?&.m3u8"
-      },
-      {
-        "link_title": "SERVER+ HD 2",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/63860/load-playlist-multi?&.m3u8"
-      },
-      {
-        "link_title": "SPORTSCAST",
-        "channel_url": "https://live-ng.kinescopecdn.net/7677099d-e76c-4fe3-8e59-ea56d07a4f66/master.m3u8"
-      },
-      {
-        "link_title": "LOW QUALITY (USE VPN)",
-        "channel_url": "http://193.47.62.41/hls/VIIIAA.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Wake Forest Demon Deacons",
-    "team2_name": "Texas Longhorns",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4327/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4332/image",
-    "time": "1798851600000",
-    "league_name": "American football || NCAA Division FBS",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-    "category": "American football",
-    "live_links": [
-      {
-        "link_title": "TSN1 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-      },
-      {
-        "link_title": "ESPN DEPORTES+ FHD",
-        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-      },
-      {
-        "link_title": "TSN3 SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-      }
-    ]
-  },
-  {
-    "team1_name": "Houston Rockets",
-    "team2_name": "Dallas Mavericks",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3412/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3411/image",
-    "time": "1798853400000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "NBA TV FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-      },
-      {
-        "link_title": "NBA FHD (2)",
-        "channel_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https"
-      },
-      {
-        "link_title": "SPORTSCAST.",
-        "channel_url": "https://live-ng.kinescopecdn.net/5ee6b4b9-a6c6-4155-a5f0-eb9ac5be7e85/master.m3u8"
-      },
-      {
-        "link_title": "LOW QUALITY (USE VPN)",
-        "channel_url": "http://193.47.62.44/hls/NOOOAA.m3u8"
-      },
-      {
-        "link_title": "5Sport FHD",
-        "channel_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Utah Jazz",
-    "team2_name": "Boston Celtics",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3434/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3422/image",
-    "time": "1798857000000",
-    "league_name": "Basketball || NBA",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "SPORTSCAST",
-        "channel_url": "https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8"
-      },
-      {
-        "link_title": "LOW QUALITY (USE VPN)",
-        "channel_url": "http://193.47.62.55/hls/NOOOAAA.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Wellington Phoenix",
-    "team2_name": "Newcastle Jets",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/7568/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2934/image",
-    "time": "1798862400000",
-    "league_name": "Football || A-League Men",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "TNT1UK SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      }
-    ]
-  },
-  {
-    "team1_name": "Sydney FC",
-    "team2_name": "Brisbane Roar",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/174106/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/174078/image",
-    "time": "1798869000000",
-    "league_name": "Football || A-League Women",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "TNT2UK SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "link_title": "TNT1UK SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      }
-    ]
-  },
-  {
-    "team1_name": "Canberra United",
-    "team2_name": "Melbourne Victory",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/174098/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/174100/image",
-    "time": "1798869600000",
-    "league_name": "Football || A-League Women",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "TNT1UK SPORTS FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      }
-    ]
-  },
-  {
-    "team1_name": "D3 T20",
-    "team2_name": "D3 T20",
-    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "time": "1798871400000",
-    "league_name": "Cricket || D3 T20 Trophy",
-    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "category": "Cricket",
-    "live_links": [
-      {
-        "link_title": "T SPORTS TV",
-        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-      },
-      {
-        "link_title": "T SPORTS HD",
-        "channel_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Illawarra Hawks",
-    "team2_name": "Cairns Taipans",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/3613/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3604/image",
-    "time": "1798871400000",
-    "league_name": "Basketball || NBL",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-    "category": "Basketball",
-    "live_links": [
-      {
-        "link_title": "Intro",
-        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
-      }
-    ]
-  },
-  {
-    "team1_name": "Western Sydney Wanderers",
-    "team2_name": "Adelaide United",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/174108/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/174076/image",
-    "time": "1798873200000",
-    "league_name": "Football || A-League Women",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
-    "category": "Football",
+    "team1_name": "CYCLING EVENTO",
+    "team2_name": "CYCLING EVENTO",
+    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "time": "1798903200000",
+    "league_name": "Other || CYCLING EVENTO",
+    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "category": "Other",
     "live_links": [
       {
         "link_title": "TNT3UK SPORTS FHD",
@@ -364,190 +520,22 @@
     ]
   },
   {
-    "team1_name": "BBL",
-    "team2_name": "BBL",
-    "team1_logo_url": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "team2_logo_url": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "time": "1798876800000",
-    "league_name": "Cricket || Big Bash League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "category": "Cricket",
+    "team1_name": "Cross Country",
+    "team2_name": "Cross Country",
+    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKCIozN5_y-Ln8mOOXrOk9srIsJrZPZlpF43uJrKX3w&s=10",
+    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKCIozN5_y-Ln8mOOXrOk9srIsJrZPZlpF43uJrKX3w&s=10",
+    "time": "1798903200000",
+    "league_name": "Other || Cross Country",
+    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKCIozN5_y-Ln8mOOXrOk9srIsJrZPZlpF43uJrKX3w&s=10",
+    "category": "Other",
     "live_links": [
       {
-        "link_title": "WILLOW FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd?|drmScheme=clearkey&drmLicense=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
+        "link_title": "TNT3UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
       },
       {
-        "link_title": "FOX SPORTS FHD",
-        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd?|drmScheme=clearkey&drmLicense=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
-      },
-      {
-        "link_title": "SERVER TV+ HD.",
-        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
-      },
-      {
-        "link_title": "WILLOW ALT",
-        "channel_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd?|drmScheme=clearkey&drmLicense=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
-      },
-      {
-        "link_title": "LOW QUALITY (USE VPN)",
-        "channel_url": "http://193.47.62.50/hls/SSSSAA.m3u8"
-      },
-      {
-        "link_title": "FANCODE FHD",
-        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "link_title": "FANCODE FHD 2",
-        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "link_title": "EUROSPORTS FHD",
-        "channel_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd?|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-      }
-    ]
-  },
-  {
-    "team1_name": "Cagliari",
-    "team2_name": "Genoa",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2719/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2713/image",
-    "time": "1798889400000",
-    "league_name": "Football || Serie A",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Brighton & Hove Albion",
-    "team2_name": "Manchester United",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/30/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/35/image",
-    "time": "1798893000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Dundee FC",
-    "team2_name": "Dundee United",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2357/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2349/image",
-    "time": "1798893000000",
-    "league_name": "Football || Scottish Premiership",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Rayo Vallecano",
-    "team2_name": "Atlético Madrid",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2818/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2836/image",
-    "time": "1798894800000",
-    "league_name": "Football || LaLiga",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Eibar",
-    "team2_name": "Real Sociedad B",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2839/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/24360/image",
-    "time": "1798894800000",
-    "league_name": "Football || LaLiga 2",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Namungo FC",
-    "team2_name": "Singida Black Stars SC",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/327299/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/353799/image",
-    "time": "1798894800000",
-    "league_name": "Football || Tanzanian Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/2353/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Al Faisaly",
-    "team2_name": "Al-Riyadh",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/56035/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/168088/image",
-    "time": "1798896600000",
-    "league_name": "Football || Saudi Pro League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Torino",
-    "team2_name": "Venezia",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2696/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2688/image",
-    "time": "1798898400000",
-    "league_name": "Football || Serie A",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Fiorentina",
-    "team2_name": "Lazio",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2693/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2699/image",
-    "time": "1798898400000",
-    "league_name": "Football || Serie A",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TNT2UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
       }
     ]
   },
@@ -556,7 +544,7 @@
     "team2_name": "SKI JUMPING",
     "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1lC5_d2OjkGD4By0OkD-jyCoGJ-_pekhreNq-Fk6EQ&s=10",
     "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1lC5_d2OjkGD4By0OkD-jyCoGJ-_pekhreNq-Fk6EQ&s=10",
-    "time": "1798900200000",
+    "time": "1798903200000",
     "league_name": "Other || SKI JUMPING",
     "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1lC5_d2OjkGD4By0OkD-jyCoGJ-_pekhreNq-Fk6EQ&s=10",
     "category": "Other",
@@ -568,338 +556,18 @@
     ]
   },
   {
-    "team1_name": "Diriyah",
-    "team2_name": "Al-Shabab",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/853574/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/34313/image",
-    "time": "1798901700000",
-    "league_name": "Football || Saudi Pro League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-    "category": "Football",
+    "team1_name": "BIATHLON",
+    "team2_name": "BIATHLON",
+    "team1_logo_url": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "team2_logo_url": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "time": "1798903200000",
+    "league_name": "Other || BIATHLON",
+    "league_icon": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "category": "Other",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Sunderland",
-    "team2_name": "Hull City",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/41/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/96/image",
-    "time": "1798902000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Nottingham Forest",
-    "team2_name": "Fulham",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/14/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/43/image",
-    "time": "1798902000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Arsenal",
-    "team2_name": "Ipswich Town",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/42/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/32/image",
-    "time": "1798902000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Liverpool FC",
-    "team2_name": "Coventry City",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/44/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/11/image",
-    "time": "1798902000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Brentford",
-    "team2_name": "Crystal Palace",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/50/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/7/image",
-    "time": "1798902000000",
-    "league_name": "Football || Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Heart of Midlothian",
-    "team2_name": "Kilmarnock",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2353/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2347/image",
-    "time": "1798902000000",
-    "league_name": "Football || Scottish Premiership",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Falkirk FC",
-    "team2_name": "Hibernian",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2363/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2354/image",
-    "time": "1798902000000",
-    "league_name": "Football || Scottish Premiership",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Motherwell",
-    "team2_name": "St. Johnstone",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2346/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2348/image",
-    "time": "1798902000000",
-    "league_name": "Football || Scottish Premiership",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Stockport County",
-    "team2_name": "Burton Albion",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/10/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/134/image",
-    "time": "1798902000000",
-    "league_name": "Football || League One",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Plymouth Argyle",
-    "team2_name": "Luton Town",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/71/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/72/image",
-    "time": "1798902000000",
-    "league_name": "Football || League One",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Cambridge United",
-    "team2_name": "Mansfield Town",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/63/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/70/image",
-    "time": "1798902000000",
-    "league_name": "Football || League One",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Northampton Town",
-    "team2_name": "Bristol Rovers",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/57/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/76/image",
-    "time": "1798902000000",
-    "league_name": "Football || League Two",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Gillingham",
-    "team2_name": "Exeter City",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/20/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/86/image",
-    "time": "1798902000000",
-    "league_name": "Football || League Two",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Zebre Rugby",
-    "team2_name": "Glasgow Warriors",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/75331/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4214/image",
-    "time": "1798902000000",
-    "league_name": "Rugby || United Rugby Championship",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Scarlets",
-    "team2_name": "Dragons",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4205/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/8084/image",
-    "time": "1798902000000",
-    "league_name": "Rugby || United Rugby Championship",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Sharks",
-    "team2_name": "Fidelity ADT Lions",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4187/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4184/image",
-    "time": "1798902000000",
-    "league_name": "Rugby || United Rugby Championship",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Saracens",
-    "team2_name": "Bath Rugby",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/4197/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/4196/image",
-    "time": "1798902300000",
-    "league_name": "Rugby || Prem Rugby",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-    "category": "Rugby",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Levante UD",
-    "team2_name": "Valencia",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/2849/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2828/image",
-    "time": "1798902900000",
-    "league_name": "Football || LaLiga",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Girona FC",
-    "team2_name": "CE Sabadell",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/24264/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/24335/image",
-    "time": "1798902900000",
-    "league_name": "Football || LaLiga 2",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-    "category": "Football",
-    "live_links": [
-      {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "College GameDay",
-    "team2_name": "College GameDay",
-    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10",
-    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10",
-    "time": "1798905600000",
-    "league_name": "Boxing || College GameDay",
-    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10",
-    "category": "Boxing",
-    "live_links": [
-      {
-        "link_title": "Link 1 .",
-        "channel_url": "https://chatgpt.hereisman.net/playlist/55418/load-playlist-multi?&.m3u8"
+        "link_title": "Link 1",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd?|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
       }
     ]
   },
@@ -914,24 +582,28 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
-      }
-    ]
-  },
-  {
-    "team1_name": "Dodoma Jiji FC",
-    "team2_name": "TRA United SC",
-    "team1_logo_url": "https://img.sofascore.com/api/v1/team/360785/image",
-    "team2_logo_url": "https://img.sofascore.com/api/v1/team/380759/image",
-    "time": "1798905600000",
-    "league_name": "Football || Tanzanian Premier League",
-    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/2353/image/dark",
-    "category": "Football",
-    "live_links": [
+        "link_title": "beIN SPORTS US FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "beIN ESPNAOL FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      },
+      {
+        "link_title": "NOVA2 SPORTS FHD",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "link_title": "HD QUALITY",
+        "channel_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550968_gqzm.m3u8?auth_key=1798907975-0-0-503b8dffd54e1d6ff3baf351417dd100&token=bb5420b86d71bbd0&device=4&platform=rrty"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/J999AAAQQQ.m3u8"
+      },
+      {
+        "link_title": "beIN SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
       }
     ]
   },
@@ -946,8 +618,8 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN4 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
       }
     ]
   },
@@ -962,8 +634,44 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "FOX DEPORTES FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+      },
+      {
+        "link_title": "FOX SOCCER+ HD",
+        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd?|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+      },
+      {
+        "link_title": "SportDigital FussBall",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Horse Racing",
+    "team2_name": "Horse Racing",
+    "team1_logo_url": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "team2_logo_url": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "time": "1798909200000",
+    "league_name": "Other || Horse Racing",
+    "league_icon": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "category": "Other",
+    "live_links": [
+      {
+        "link_title": "FOX1 SPORTS FHD.",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd?|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
+      },
+      {
+        "link_title": "FOX2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd?|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+      },
+      {
+        "link_title": "HORSE TV",
+        "channel_url": "https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8"
+      },
+      {
+        "link_title": "HNC Australia",
+        "channel_url": "https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8"
       }
     ]
   },
@@ -978,8 +686,16 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "BEIN3 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "link_title": "SPORT1 CZ FHD",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "link_title": "CBS SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
       }
     ]
   },
@@ -994,8 +710,12 @@
     "category": "American football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN3 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+      },
+      {
+        "link_title": "ESPN DEPORTES+ FHD",
+        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
       }
     ]
   },
@@ -1026,8 +746,16 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "SKY SPORTS EPL - FHD",
+        "channel_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme="
+      },
+      {
+        "link_title": "FOX SPORTS PL FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd?|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+      },
+      {
+        "link_title": "SKY SPORTS EPL FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
       }
     ]
   },
@@ -1042,8 +770,16 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "BeIN2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "link_title": "ESPN DEPORTES+ FHD",
+        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      },
+      {
+        "link_title": "beIN ENGLISH LaLiga- FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd?|drmScheme=clearkey&drmLicense=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305"
       }
     ]
   },
@@ -1058,8 +794,8 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "LaLiga Hypermotion",
+        "channel_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   },
@@ -1090,8 +826,8 @@
     "category": "Rugby",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TNT1UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
       }
     ]
   },
@@ -1106,8 +842,8 @@
     "category": "Rugby",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "PREMIER1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
       }
     ]
   },
@@ -1122,8 +858,8 @@
     "category": "Rugby",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "PREMIERE2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
       }
     ]
   },
@@ -1138,8 +874,12 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN5 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+      },
+      {
+        "link_title": "TSN1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
       }
     ]
   },
@@ -1154,8 +894,16 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd?|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+      },
+      {
+        "link_title": "SKY SPORTS MIX FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+      },
+      {
+        "link_title": "NOVA1 SPORTS FHD",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       }
     ]
   },
@@ -1170,8 +918,48 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
+      }
+    ]
+  },
+  {
+    "team1_name": "DARTS PDC",
+    "team2_name": "DARTS PDC",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "time": "1798916400000",
+    "league_name": "Other || DARTS PDC",
+    "league_icon": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "category": "Other",
+    "live_links": [
+      {
+        "link_title": "SPORTS1 FHD.",
+        "channel_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd?|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+      },
+      {
+        "link_title": "NOVA2 SPORTS FHD",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "DePaul Blue Demons",
+    "team2_name": "Providence Friars",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/86686/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/87350/image",
+    "time": "1798916400000",
+    "league_name": "Basketball || NCAA Men's Division I",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "FOX1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd?|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
       }
     ]
   },
@@ -1186,8 +974,16 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TNT2UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "link_title": "BEIN3 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "link_title": "SPORT1 CZ FHD",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       }
     ]
   },
@@ -1202,8 +998,8 @@
     "category": "Rugby",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "PREMIER1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
       }
     ]
   },
@@ -1218,8 +1014,20 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "BeIN2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "link_title": "PREMIERE2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+      },
+      {
+        "link_title": "ESPN DEPORTES+ FHD",
+        "channel_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      },
+      {
+        "link_title": "beIN ENGLISH LaLiga- FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd?|drmScheme=clearkey&drmLicense=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305"
       }
     ]
   },
@@ -1234,8 +1042,12 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "LaLiga Hypermotion",
+        "channel_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      },
+      {
+        "link_title": "LaLiga Hypermotion2",
+        "channel_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd?|drmScheme=clearkey&drmLicense=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f"
       }
     ]
   },
@@ -1250,8 +1062,12 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "beIN SPORTS US FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "link_title": "beIN ESPNAOL FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
       }
     ]
   },
@@ -1266,8 +1082,8 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1282,8 +1098,8 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1298,8 +1114,8 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1314,8 +1130,20 @@
     "category": "Football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "DSPORTS + FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+      },
+      {
+        "link_title": "SportDigital FussBall",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      },
+      {
+        "link_title": "BEIN3 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "link_title": "BeIN SPORTS3 -- FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd?|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
       }
     ]
   },
@@ -1330,8 +1158,12 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN5 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+      },
+      {
+        "link_title": "TSN4 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
       }
     ]
   },
@@ -1346,8 +1178,12 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "SKY SPORTS MIX FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+      },
+      {
+        "link_title": "SKY TOP EVENT FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
       }
     ]
   },
@@ -1362,8 +1198,8 @@
     "category": "American football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd?|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
       }
     ]
   },
@@ -1378,8 +1214,8 @@
     "category": "American football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1394,8 +1230,12 @@
     "category": "American football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN3 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+      },
+      {
+        "link_title": "SPORTV BR+ FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd?|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
       }
     ]
   },
@@ -1410,8 +1250,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "NBA TV FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
       }
     ]
   },
@@ -1426,8 +1266,48 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+      },
+      {
+        "link_title": "TSN5 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Maryland Terrapins",
+    "team2_name": "UCLA Bruins",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/34611/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/34626/image",
+    "time": "1798930800000",
+    "league_name": "Basketball || NCAA Men's Division I",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "FOX1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd?|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
+      },
+      {
+        "link_title": "FOX DEPORTES FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+      }
+    ]
+  },
+  {
+    "team1_name": "AEW COLLISION",
+    "team2_name": "AEW COLLISION",
+    "team1_logo_url": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "team2_logo_url": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "time": "1798934400000",
+    "league_name": "Boxing || AEW COLLISION ",
+    "league_icon": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "category": "Boxing",
+    "live_links": [
+      {
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1522,8 +1402,8 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "PREMIERE2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
       }
     ]
   },
@@ -1554,8 +1434,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1570,8 +1450,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1586,8 +1466,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "NBA TV FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
       }
     ]
   },
@@ -1602,8 +1482,8 @@
     "category": "American football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN2 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd?|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
       }
     ]
   },
@@ -1634,8 +1514,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1650,8 +1530,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1666,8 +1546,44 @@
     "category": "American football",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN3 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+      },
+      {
+        "link_title": "SPORTV BR+ FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd?|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+      }
+    ]
+  },
+  {
+    "team1_name": "UTEP Miners",
+    "team2_name": "New Mexico Lobos",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/41208/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/41214/image",
+    "time": "1798938000000",
+    "league_name": "Basketball || NCAA Men's Division I",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "FOX1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd?|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
+      }
+    ]
+  },
+  {
+    "team1_name": "Tomateros de Culiacán",
+    "team2_name": "Charros de Jalisco",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/189177/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/407245/image",
+    "time": "1798938300000",
+    "league_name": "Baseball || Liga Mexicana del Pacifico",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/19488/image/dark",
+    "category": "Baseball",
+    "live_links": [
+      {
+        "link_title": "FOX DEPORTES FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
       }
     ]
   },
@@ -1682,8 +1598,12 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "TSN1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+      },
+      {
+        "link_title": "TSN5 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
       }
     ]
   },
@@ -1698,8 +1618,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1730,8 +1650,8 @@
     "category": "Basketball",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "Intro",
+        "channel_url": "https://raw.githubusercontent.com/nightbirdscompany/4kstreamzdata/refs/heads/main/app/video/4K%20Streamz%20Intro.mp4"
       }
     ]
   },
@@ -1746,8 +1666,12 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "PREMIER1 SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "link_title": "SKY SPORTS MIX FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
       }
     ]
   },
@@ -1778,8 +1702,8 @@
     "category": "Hockey",
     "live_links": [
       {
-        "link_title": "STREAM+ HD",
-        "channel_url": "https://file.genoads.com/ch1.m3u8"
+        "link_title": "NOVA1 SPORTS FHD",
+        "channel_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       }
     ]
   },
@@ -1794,8 +1718,120 @@
     "category": "Basketball",
     "live_links": [
       {
+        "link_title": "NBA TV FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd?|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
+      }
+    ]
+  },
+  {
+    "team1_name": "New Zealand Breakers",
+    "team2_name": "Perth Wildcats",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/122090/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3609/image",
+    "time": "1798948800000",
+    "league_name": "Basketball || NBL",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
         "link_title": "STREAM+ HD",
         "channel_url": "https://file.genoads.com/ch1.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "Melbourne Victory",
+    "team2_name": "Perth Glory",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/5970/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/2945/image",
+    "time": "1798956000000",
+    "league_name": "Football || A-League Men",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+    "category": "Football",
+    "live_links": [
+      {
+        "link_title": "TNT1UK SPORTS FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      }
+    ]
+  },
+  {
+    "team1_name": "Brisbane Bullets",
+    "team2_name": "Melbourne United",
+    "team1_logo_url": "https://img.sofascore.com/api/v1/team/233139/image",
+    "team2_logo_url": "https://img.sofascore.com/api/v1/team/3608/image",
+    "time": "1798956000000",
+    "league_name": "Basketball || NBL",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+    "category": "Basketball",
+    "live_links": [
+      {
+        "link_title": "STREAM+ HD",
+        "channel_url": "https://file.genoads.com/ch1.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "D3 T20",
+    "team2_name": "D3 T20",
+    "team1_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "team2_logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "time": "1798957800000",
+    "league_name": "Cricket || D3 T20 Trophy",
+    "league_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "T SPORTS TV",
+        "channel_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+      },
+      {
+        "link_title": "T SPORTS HD",
+        "channel_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+      }
+    ]
+  },
+  {
+    "team1_name": "BBL",
+    "team2_name": "BBL",
+    "team1_logo_url": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "team2_logo_url": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "time": "1798964100000",
+    "league_name": "Cricket || Big Bash League",
+    "league_icon": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "category": "Cricket",
+    "live_links": [
+      {
+        "link_title": "FOX SPORTS FHD",
+        "channel_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd?|drmScheme=clearkey&drmLicense=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
+      },
+      {
+        "link_title": "TAPMAD - BDIX",
+        "channel_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      },
+      {
+        "link_title": "SERVER TV+ HD.",
+        "channel_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+      },
+      {
+        "link_title": "EUROSPORT HD",
+        "channel_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+      },
+      {
+        "link_title": "PTV SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      },
+      {
+        "link_title": "TEN SPORTS HD",
+        "channel_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+      },
+      {
+        "link_title": "LOW QUALITY (USE VPN)",
+        "channel_url": "http://193.47.62.55/hls/bbbbAAAA.m3u8"
+      },
+      {
+        "link_title": "WILLOW FHD",
+        "channel_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
       }
     ]
   },
